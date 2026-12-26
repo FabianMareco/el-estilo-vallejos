@@ -1,5 +1,6 @@
 import Navigation from '@/components/Navigation';
 import HeroSection from '@/components/HeroSection';
+import WorkshopSection, { isWorkshopActive } from '@/components/WorkshopSection';
 import BiographySection from '@/components/BiographySection';
 import TechniqueSection from '@/components/TechniqueSection';
 import InterviewsSection from '@/components/InterviewsSection';
@@ -11,10 +12,13 @@ import LegacySection from '@/components/LegacySection';
 import Footer from '@/components/Footer';
 
 export default function HomePage() {
+  const showWorkshop = isWorkshopActive();
+
   return (
     <main>
       <Navigation />
-      <HeroSection />
+      <HeroSection showWorkshop={showWorkshop} />
+      {showWorkshop && <WorkshopSection />}
       <BiographySection />
       <TechniqueSection />
       <InterviewsSection />

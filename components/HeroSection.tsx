@@ -2,7 +2,7 @@
 import { useTranslations } from 'next-intl';
 import { ArrowDown, Flame } from 'lucide-react';
 
-export default function HeroSection() {
+export default function HeroSection({ showWorkshop = false }: { showWorkshop?: boolean }) {
   const t = useTranslations('hero');
 
   return (
@@ -125,6 +125,16 @@ export default function HeroSection() {
               {t('cta_secondary')}
             </a>
           </div>
+
+          {showWorkshop && (
+            <a
+              href="#workshop"
+              className="inline-block mt-8 py-2 font-body text-lg text-[#F0C842] underline underline-offset-4 decoration-[#D4A017]/60 hover:text-[#F5F0E8] transition-colors"
+              style={{ animation: 'fadeUp 0.8s ease 1.1s both' }}
+            >
+              {t('workshop_link')}
+            </a>
+          )}
         </div>
 
         {/* Stats bar */}

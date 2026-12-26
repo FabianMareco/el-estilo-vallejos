@@ -15,9 +15,21 @@
     "description": "Maestro, bailarín, pedagogo. Una llama que sigue ardiendo en cada paso de quienes tuvieron el privilegio de aprender con él.",
     "cta_primary": "Explorar el legado",
     "cta_secondary": "Ver testimonios",
+    "workshop_link": "Workshop Estilo Vallejos: febrero de 2027",
     "years": "Más de 40 años de trayectoria",
     "students": "Generaciones de bailarines",
     "university": "Universidad Nacional de las Artes"
+  },
+  "workshop": {
+    "eyebrow": "Un legado que sigue vivo",
+    "title": "Workshop Estilo Vallejos",
+    "date": "Febrero de 2027",
+    "place": "Buenos Aires, Argentina",
+    "description": "Danza jazz con Cecilia Guterman, discípula directa de Manuel Vallejos y docente de la UNA. Lo aprendió de él y hoy lo transmite.",
+    "soon": "Próximamente anunciaremos fecha, lugar e inscripción.",
+    "cta": "Pedir información",
+    "mail_subject": "Consulta sobre el Workshop Estilo Vallejos, febrero de 2027",
+    "video_label": "Video de presentación del Workshop Estilo Vallejos"
   },
   "biography": {
     "title": "Biografía",
