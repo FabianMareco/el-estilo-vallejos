@@ -72,23 +72,25 @@ export default function HeroSection({ showWorkshop = false }: { showWorkshop?: b
           </div>
 
           {/* Main title */}
-          <h1
-            className="font-display text-[clamp(4rem,12vw,10rem)] font-light leading-[0.9] tracking-[-0.02em] text-[#F5F0E8] mb-2"
-            style={{ animation: 'fadeUp 0.8s ease 0.4s both' }}
-          >
-            Manuel
-          </h1>
-          <h1
-            className="font-display text-[clamp(4rem,12vw,10rem)] font-light leading-[0.9] tracking-[-0.02em] mb-8"
-            style={{
-              animation: 'fadeUp 0.8s ease 0.55s both',
-              background: 'linear-gradient(135deg, #D4A017 0%, #F0C842 50%, #B8860B 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-            }}
-          >
-            Vallejos
+          <h1>
+            <span
+              className="block font-display text-[clamp(4rem,12vw,10rem)] font-light leading-[0.9] tracking-[-0.02em] text-[#F5F0E8] mb-2"
+              style={{ animation: 'fadeUp 0.8s ease 0.4s both' }}
+            >
+              Manuel{' '}
+            </span>
+            <span
+              className="block font-display text-[clamp(4rem,12vw,10rem)] font-light leading-[0.9] tracking-[-0.02em] mb-8"
+              style={{
+                animation: 'fadeUp 0.8s ease 0.55s both',
+                background: 'linear-gradient(135deg, #D4A017 0%, #F0C842 50%, #B8860B 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+              }}
+            >
+              Vallejos
+            </span>
           </h1>
 
           {/* Subtitle */}
@@ -101,7 +103,7 @@ export default function HeroSection({ showWorkshop = false }: { showWorkshop?: b
 
           {/* Description */}
           <p
-            className="font-body text-base text-[#F5F0E8]/50 mb-12 max-w-lg leading-relaxed"
+            className="font-body text-base text-[#F5F0E8]/70 mb-12 max-w-lg leading-relaxed"
             style={{ animation: 'fadeUp 0.8s ease 0.85s both' }}
           >
             {t('description')}
@@ -149,7 +151,7 @@ export default function HeroSection({ showWorkshop = false }: { showWorkshop?: b
           ].map((stat, i) => (
             <div key={i}>
               <div className="font-display text-3xl text-[#D4A017] font-light">{stat.value}</div>
-              <div className="font-mono text-[10px] text-[#F5F0E8]/40 tracking-widest uppercase mt-1 leading-tight">
+              <div className="font-mono text-xs text-[#F5F0E8]/70 tracking-widest uppercase mt-1 leading-tight">
                 {stat.label}
               </div>
             </div>
@@ -162,7 +164,7 @@ export default function HeroSection({ showWorkshop = false }: { showWorkshop?: b
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40"
         style={{ animation: 'fadeIn 1s ease 2s both' }}
       >
-        <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#F5F0E8]">
+        <span className="font-mono text-xs tracking-[0.3em] uppercase text-[#F5F0E8]">
           Scroll
         </span>
         <ArrowDown size={14} className="text-[#D4A017] animate-bounce" />

@@ -51,11 +51,39 @@ function Lightbox({
     return () => window.removeEventListener('keydown', handler);
   }, [onClose, prev, next]);
 
+  // Al abrir, el foco entra al visor; al cerrar, vuelve a la pieza elegida.
+  const dialogRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const previous = document.activeElement as HTMLElement | null;
+    dialogRef.current?.focus();
+    return () => previous?.focus();
+  }, []);
+
+  const trapFocus = (e: React.KeyboardEvent) => {
+    if (e.key !== 'Tab' || !dialogRef.current) return;
+    const nodes = dialogRef.current.querySelectorAll<HTMLElement>('a[href], button, iframe');
+    const first = nodes[0];
+    const last = nodes[nodes.length - 1];
+    if (e.shiftKey && (document.activeElement === first || document.activeElement === dialogRef.current)) {
+      e.preventDefault();
+      last?.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first?.focus();
+    }
+  };
+
   if (!item) return null;
 
   return (
     <div
-      className="fixed inset-0 z-[100] bg-[#0A0806]/98 flex flex-col"
+      ref={dialogRef}
+      role="dialog"
+      aria-modal="true"
+      aria-label={item.title}
+      tabIndex={-1}
+      className="fixed inset-0 z-[100] bg-[#0A0806]/[0.98] flex flex-col overscroll-contain"
+      onKeyDown={trapFocus}
       onClick={onClose}
     >
       {/* Top bar */}
@@ -65,9 +93,9 @@ function Lightbox({
       >
         <div>
           <p className="font-display text-base text-[#F5F0E8]/90">{item.title}</p>
-          <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/60 mt-0.5">
+          <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 mt-0.5">
             {item.category}
-            <span className="text-[#F5F0E8]/20 mx-2">·</span>
+            <span className="text-[#F5F0E8]/70 mx-2">·</span>
             {current + 1} / {items.length}
           </p>
         </div>
@@ -76,14 +104,16 @@ function Lightbox({
             href={getViewUrl(item.driveId)}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase text-[#D4A017]/60 hover:text-[#D4A017] transition-colors"
+            className="flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 hover:text-[#D4A017] transition-colors"
           >
             <Maximize2 size={12} />
             Drive
           </a>
           <button
+            type="button"
+            aria-label="Cerrar"
             onClick={onClose}
-            className="text-[#F5F0E8]/40 hover:text-[#F5F0E8] transition-colors"
+            className="text-[#F5F0E8]/70 hover:text-[#F5F0E8] transition-colors"
           >
             <X size={20} />
           </button>
@@ -94,8 +124,10 @@ function Lightbox({
       <div className="flex-1 flex items-center justify-center relative overflow-hidden" onClick={(e) => e.stopPropagation()}>
         {/* Prev */}
         <button
+          type="button"
+          aria-label="Anterior"
           onClick={prev}
-          className="absolute left-4 z-10 w-10 h-10 flex items-center justify-center border border-[#F5F0E8]/10 hover:border-[#D4A017]/50 text-[#F5F0E8]/40 hover:text-[#D4A017] transition-all"
+          className="absolute left-4 z-10 w-10 h-10 flex items-center justify-center border border-[#F5F0E8]/10 hover:border-[#D4A017]/50 text-[#F5F0E8]/70 hover:text-[#D4A017] transition-all"
         >
           <ChevronLeft size={18} />
         </button>
@@ -115,6 +147,7 @@ function Lightbox({
               <iframe
                 key={item.driveId}
                 src={getVideoEmbed(item.driveId)}
+                title={item.title}
                 className="w-full h-full border-0"
                 allow="autoplay"
                 allowFullScreen
@@ -125,8 +158,10 @@ function Lightbox({
 
         {/* Next */}
         <button
+          type="button"
+          aria-label="Siguiente"
           onClick={next}
-          className="absolute right-4 z-10 w-10 h-10 flex items-center justify-center border border-[#F5F0E8]/10 hover:border-[#D4A017]/50 text-[#F5F0E8]/40 hover:text-[#D4A017] transition-all"
+          className="absolute right-4 z-10 w-10 h-10 flex items-center justify-center border border-[#F5F0E8]/10 hover:border-[#D4A017]/50 text-[#F5F0E8]/70 hover:text-[#D4A017] transition-all"
         >
           <ChevronRight size={18} />
         </button>
@@ -135,7 +170,7 @@ function Lightbox({
       {/* Description */}
       {item.description && (
         <div className="px-6 py-3 border-t border-[#F5F0E8]/5 flex-shrink-0" onClick={(e) => e.stopPropagation()}>
-          <p className="font-body text-xs text-[#F5F0E8]/40 italic max-w-2xl">{item.description}</p>
+          <p className="font-body text-xs text-[#F5F0E8]/70 italic max-w-2xl">{item.description}</p>
         </div>
       )}
 
@@ -148,6 +183,9 @@ function Lightbox({
           {items.map((it, idx) => (
             <button
               key={it.id}
+              type="button"
+              aria-label={it.title}
+              aria-current={idx === current}
               onClick={() => setCurrent(idx)}
               className={`flex-shrink-0 w-12 h-12 overflow-hidden border-2 transition-all ${
                 idx === current ? 'border-[#D4A017]' : 'border-transparent opacity-40 hover:opacity-70'
@@ -172,10 +210,22 @@ function Lightbox({
   );
 }
 
+// Enter o espacio abren la pieza, igual que un clic.
+const onEnter = (action: () => void) => (e: React.KeyboardEvent) => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    action();
+  }
+};
+
 // ── Video Card ────────────────────────────────────────────────
 function VideoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) {
   return (
     <div
+      role="button"
+      tabIndex={0}
+      aria-label={`Abrir: ${item.title}`}
+      onKeyDown={onEnter(onClick)}
       onClick={onClick}
       className="group cursor-pointer relative overflow-hidden border border-[#F5F0E8]/5 hover:border-[#D4A017]/30 transition-all duration-300"
     >
@@ -194,7 +244,7 @@ function VideoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) 
         </div>
         {/* Category badge */}
         <div className="absolute top-2 left-2">
-          <span className="font-mono text-[9px] tracking-widest uppercase bg-[#D4A017]/20 text-[#D4A017] px-2 py-0.5">
+          <span className="font-mono text-xs tracking-widest uppercase bg-[#D4A017]/20 text-[#D4A017] px-2 py-0.5">
             {item.category}
           </span>
         </div>
@@ -205,7 +255,7 @@ function VideoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) 
           {item.title}
         </p>
         {item.description && (
-          <p className="font-body text-[10px] text-[#F5F0E8]/30 mt-1.5 leading-relaxed line-clamp-2">
+          <p className="font-body text-xs text-[#F5F0E8]/70 mt-1.5 leading-relaxed line-clamp-2">
             {item.description}
           </p>
         )}
@@ -218,12 +268,17 @@ function VideoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) 
 function PhotoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) {
   return (
     <div
+      role="button"
+      tabIndex={0}
+      aria-label={`Abrir: ${item.title}`}
+      onKeyDown={onEnter(onClick)}
       onClick={onClick}
       className="group cursor-pointer relative overflow-hidden"
     >
       <div className="relative overflow-hidden">
         <img
           src={getThumb(item.driveId, 500)}
+          loading="lazy"
           alt={item.title}
           className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
           style={{ filter: 'contrast(1.05) saturate(0.85)' }}
@@ -234,14 +289,14 @@ function PhotoCard({ item, onClick }: { item: MediaItem; onClick: () => void }) 
         />
         {/* Overlay */}
         <div className="absolute inset-0 bg-[#1A1612]/0 group-hover:bg-[#1A1612]/40 transition-all duration-300 flex items-end justify-start p-3">
-          <span className="font-mono text-[9px] tracking-widest uppercase text-[#D4A017] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <span className="font-mono text-xs tracking-widest uppercase text-[#D4A017] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
             {item.category}
           </span>
         </div>
       </div>
       {item.title !== 'Manuel Vallejos' && item.description && (
         <div className="p-2 bg-[#141210]">
-          <p className="font-body text-[10px] text-[#F5F0E8]/35 leading-snug line-clamp-1">
+          <p className="font-body text-xs text-[#F5F0E8]/70 leading-snug line-clamp-1">
             {item.title}
           </p>
         </div>
@@ -280,7 +335,7 @@ export default function GalleryPage() {
       : ALL_CATEGORIES;
 
   return (
-    <div className="min-h-screen bg-[#1A1612]">
+    <main className="min-h-screen bg-[#1A1612]">
       {/* Header */}
       <div className="sticky top-0 z-40 bg-[#1A1612]/95 backdrop-blur-md border-b border-[#F5F0E8]/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
@@ -289,29 +344,35 @@ export default function GalleryPage() {
             <div className="flex items-center gap-4">
               <Link
                 href="/"
-                className="flex items-center gap-2 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/40 hover:text-[#D4A017] transition-colors"
+                className="flex items-center gap-2 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 hover:text-[#D4A017] transition-colors"
               >
                 <ArrowLeft size={12} />
                 Inicio
               </Link>
-              <span className="text-[#F5F0E8]/15">·</span>
-              <span className="font-display text-lg text-[#F5F0E8]/80">
+              <span className="text-[#F5F0E8]/70">·</span>
+              <h1 className="font-display text-lg text-[#F5F0E8]/80">
                 Manuel <span className="text-[#D4A017]">Vallejos</span>
-                <span className="font-body text-sm text-[#F5F0E8]/30 ml-2">— Galería</span>
-              </span>
+                <span className="font-body text-sm text-[#F5F0E8]/70 ml-2">— Galería</span>
+              </h1>
             </div>
 
             {/* View toggle */}
             <div className="hidden sm:flex items-center gap-1 border border-[#F5F0E8]/10 p-1">
               <button
+                type="button"
+                aria-label="Ver en grilla"
+                aria-pressed={view === 'grid'}
                 onClick={() => setView('grid')}
-                className={`p-1.5 transition-colors ${view === 'grid' ? 'text-[#D4A017]' : 'text-[#F5F0E8]/30 hover:text-[#F5F0E8]/60'}`}
+                className={`p-1.5 transition-colors ${view === 'grid' ? 'text-[#D4A017]' : 'text-[#F5F0E8]/70 hover:text-[#F5F0E8]/60'}`}
               >
                 <Grid3X3 size={14} />
               </button>
               <button
+                type="button"
+                aria-label="Ver en lista"
+                aria-pressed={view === 'list'}
                 onClick={() => setView('list')}
-                className={`p-1.5 transition-colors ${view === 'list' ? 'text-[#D4A017]' : 'text-[#F5F0E8]/30 hover:text-[#F5F0E8]/60'}`}
+                className={`p-1.5 transition-colors ${view === 'list' ? 'text-[#D4A017]' : 'text-[#F5F0E8]/70 hover:text-[#F5F0E8]/60'}`}
               >
                 <Rows3 size={14} />
               </button>
@@ -319,7 +380,7 @@ export default function GalleryPage() {
           </div>
 
           {/* Tabs */}
-          <div className="flex items-center gap-0 border-b border-[#F5F0E8]/5 -mb-px">
+          <div className="flex items-center gap-0 border-b border-[#F5F0E8]/5 -mb-px overflow-x-auto">
             {[
               { key: 'all', label: 'Todo el archivo', icon: null, count: ALL_MEDIA.length },
               { key: 'photos', label: 'Fotografías', icon: <ImageIcon size={11} />, count: PHOTOS.length },
@@ -327,16 +388,18 @@ export default function GalleryPage() {
             ].map((tab) => (
               <button
                 key={tab.key}
+                type="button"
+                aria-pressed={activeTab === tab.key}
                 onClick={() => { setActiveTab(tab.key as any); setActiveCategory('Todos'); }}
-                className={`flex items-center gap-1.5 px-5 py-3 border-b-2 font-mono text-xs tracking-widest uppercase transition-all ${
+                className={`flex items-center gap-1.5 shrink-0 whitespace-nowrap px-5 py-3 border-b-2 font-mono text-xs tracking-widest uppercase transition-all ${
                   activeTab === tab.key
                     ? 'border-[#D4A017] text-[#D4A017]'
-                    : 'border-transparent text-[#F5F0E8]/35 hover:text-[#F5F0E8]/60'
+                    : 'border-transparent text-[#F5F0E8]/70 hover:text-[#F5F0E8]/60'
                 }`}
               >
                 {tab.icon}
                 {tab.label}
-                <span className={`text-[9px] px-1.5 py-0.5 ${activeTab === tab.key ? 'bg-[#D4A017]/20 text-[#D4A017]' : 'bg-[#F5F0E8]/5 text-[#F5F0E8]/25'}`}>
+                <span className={`text-xs px-1.5 py-0.5 ${activeTab === tab.key ? 'bg-[#D4A017]/20 text-[#D4A017]' : 'bg-[#F5F0E8]/5 text-[#F5F0E8]/70'}`}>
                   {tab.count}
                 </span>
               </button>
@@ -351,17 +414,19 @@ export default function GalleryPage() {
           {categories.map((cat) => (
             <button
               key={cat}
+              type="button"
+              aria-pressed={activeCategory === cat}
               onClick={() => setActiveCategory(cat)}
-              className={`font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 border transition-all duration-200 ${
+              className={`font-mono text-xs tracking-widest uppercase px-3 py-1.5 border transition-all duration-200 ${
                 activeCategory === cat
                   ? 'border-[#D4A017] bg-[#D4A017]/15 text-[#D4A017]'
-                  : 'border-[#F5F0E8]/10 text-[#F5F0E8]/35 hover:border-[#F5F0E8]/25 hover:text-[#F5F0E8]/60'
+                  : 'border-[#F5F0E8]/10 text-[#F5F0E8]/70 hover:border-[#F5F0E8]/25 hover:text-[#F5F0E8]/60'
               }`}
             >
               {cat}
             </button>
           ))}
-          <span className="font-mono text-[10px] text-[#F5F0E8]/20 self-center ml-2">
+          <span className="font-mono text-xs text-[#F5F0E8]/70 self-center ml-2">
             {filtered.length} elementos
           </span>
         </div>
@@ -369,7 +434,7 @@ export default function GalleryPage() {
         {/* Grid */}
         {filtered.length === 0 ? (
           <div className="py-20 text-center">
-            <p className="font-display text-xl italic text-[#F5F0E8]/30">No hay elementos en esta categoría.</p>
+            <p className="font-display text-xl italic text-[#F5F0E8]/70">No hay elementos en esta categoría.</p>
           </div>
         ) : view === 'grid' ? (
           <div className={`grid gap-3 ${
@@ -399,8 +464,12 @@ export default function GalleryPage() {
             {filtered.map((item, idx) => (
               <div
                 key={item.id}
+                role="button"
+                tabIndex={0}
+                aria-label={`Abrir: ${item.title}`}
+                onKeyDown={onEnter(() => openLightbox(filtered, idx))}
                 onClick={() => openLightbox(filtered, idx)}
-                className="flex items-center gap-5 p-4 border border-[#F5F0E8]/5 hover:border-[#D4A017]/25 hover:bg-[#D4A017]/3 transition-all duration-200 cursor-pointer group"
+                className="flex items-center gap-5 p-4 border border-[#F5F0E8]/5 hover:border-[#D4A017]/25 hover:bg-[#D4A017]/[0.03] transition-all duration-200 cursor-pointer group"
               >
                 {/* Thumb */}
                 <div className="w-16 h-12 flex-shrink-0 overflow-hidden bg-[#1C1409]">
@@ -412,7 +481,7 @@ export default function GalleryPage() {
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center">
-                      <Play size={12} className="text-[#D4A017]/60" />
+                      <Play size={12} className="text-[#D4A017]/90" />
                     </div>
                   )}
                 </div>
@@ -422,20 +491,20 @@ export default function GalleryPage() {
                     {item.title}
                   </p>
                   {item.description && (
-                    <p className="font-body text-[10px] text-[#F5F0E8]/30 mt-0.5 truncate">
+                    <p className="font-body text-xs text-[#F5F0E8]/70 mt-0.5 truncate">
                       {item.description}
                     </p>
                   )}
                 </div>
                 {/* Meta */}
                 <div className="flex items-center gap-4 flex-shrink-0">
-                  <span className="font-mono text-[9px] tracking-widest uppercase text-[#D4A017]/50 border border-[#D4A017]/20 px-2 py-0.5 hidden sm:inline">
+                  <span className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 border border-[#D4A017]/20 px-2 py-0.5 hidden sm:inline">
                     {item.category}
                   </span>
-                  <span className="font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/20">
+                  <span className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70">
                     {item.type === 'photo' ? 'JPG' : 'MP4'}
                   </span>
-                  <ChevronRight size={12} className="text-[#F5F0E8]/20 group-hover:text-[#D4A017] transition-colors" />
+                  <ChevronRight size={12} className="text-[#F5F0E8]/70 group-hover:text-[#D4A017] transition-colors" />
                 </div>
               </div>
             ))}
@@ -451,6 +520,6 @@ export default function GalleryPage() {
           onClose={() => setLightboxItems(null)}
         />
       )}
-    </div>
+    </main>
   );
 }

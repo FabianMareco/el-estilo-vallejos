@@ -158,7 +158,7 @@ function ShirtSelector({ onAdd }: { onAdd: (item: Omit<CartItem, 'qty'>) => void
     <div className="grid lg:grid-cols-2 gap-6">
       {/* Left: design picker */}
       <div className="space-y-3">
-        <p className="font-mono text-[10px] tracking-widest uppercase text-[#D4A017]/60">
+        <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90">
           Seleccioná el diseño
         </p>
         {SHIRTS_DATA.map(shirt => (
@@ -167,8 +167,8 @@ function ShirtSelector({ onAdd }: { onAdd: (item: Omit<CartItem, 'qty'>) => void
             onClick={() => setSelected(shirt)}
             className={`w-full text-left flex items-center gap-4 p-3 border transition-all duration-200 ${
               selected.id === shirt.id
-                ? 'border-[#D4A017] bg-[#D4A017]/8'
-                : 'border-[#F5F0E8]/8 hover:border-[#F5F0E8]/20'
+                ? 'border-[#D4A017] bg-[#D4A017]/[0.08]'
+                : 'border-[#F5F0E8]/[0.08] hover:border-[#F5F0E8]/20'
             }`}
           >
             {/* Mini preview */}
@@ -180,7 +180,7 @@ function ShirtSelector({ onAdd }: { onAdd: (item: Omit<CartItem, 'qty'>) => void
               <p className={`font-display text-sm leading-snug ${selected.id === shirt.id ? 'text-[#F0C842]' : 'text-[#F5F0E8]/70'}`}>
                 {shirt.name}
               </p>
-              <p className="font-body text-[10px] text-[#F5F0E8]/35 mt-0.5">{shirt.desc}</p>
+              <p className="font-body text-xs text-[#F5F0E8]/70 mt-0.5">{shirt.desc}</p>
             </div>
             {selected.id === shirt.id && <Check size={12} className="text-[#D4A017] flex-shrink-0" />}
           </button>
@@ -197,12 +197,12 @@ function ShirtSelector({ onAdd }: { onAdd: (item: Omit<CartItem, 'qty'>) => void
 
         {/* Color toggle */}
         <div className="mb-4">
-          <p className="font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/30 mb-2">Color</p>
+          <p className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 mb-2">Color</p>
           <div className="flex gap-2">
             {(['Negro', 'Blanco'] as const).map(c => (
               <button key={c} onClick={() => setColor(c)}
                 className={`flex items-center gap-2 px-4 py-2 border font-mono text-xs tracking-widest transition-all ${
-                  color === c ? 'border-[#D4A017] bg-[#D4A017]/10 text-[#D4A017]' : 'border-[#F5F0E8]/15 text-[#F5F0E8]/40 hover:border-[#F5F0E8]/30'
+                  color === c ? 'border-[#D4A017] bg-[#D4A017]/10 text-[#D4A017]' : 'border-[#F5F0E8]/15 text-[#F5F0E8]/70 hover:border-[#F5F0E8]/30'
                 }`}>
                 <div className={`w-3 h-3 rounded-full border ${c === 'Negro' ? 'bg-[#111] border-[#555]' : 'bg-[#F5F0E8] border-[#ccc]'}`} />
                 {c}
@@ -213,16 +213,16 @@ function ShirtSelector({ onAdd }: { onAdd: (item: Omit<CartItem, 'qty'>) => void
 
         {/* Size */}
         <div className="mb-5">
-          <p className="font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/30 mb-2">Talle</p>
+          <p className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 mb-2">Talle</p>
           <div className="flex flex-wrap gap-1.5">
             {SIZES.map(s => (
               <button key={s} onClick={() => setSize(s)}
-                className={`w-10 h-9 font-mono text-[11px] border transition-all ${
-                  size === s ? 'border-[#D4A017] bg-[#D4A017]/15 text-[#D4A017]' : 'border-[#F5F0E8]/15 text-[#F5F0E8]/40 hover:border-[#F5F0E8]/30'
+                className={`w-10 h-9 font-mono text-xs border transition-all ${
+                  size === s ? 'border-[#D4A017] bg-[#D4A017]/15 text-[#D4A017]' : 'border-[#F5F0E8]/15 text-[#F5F0E8]/70 hover:border-[#F5F0E8]/30'
                 }`}>{s}</button>
             ))}
           </div>
-          {!size && <p className="font-mono text-[9px] text-[#F5F0E8]/25 mt-1.5">Seleccioná un talle para continuar</p>}
+          {!size && <p className="font-mono text-xs text-[#F5F0E8]/70 mt-1.5">Seleccioná un talle para continuar</p>}
         </div>
 
         {/* Add button */}
@@ -251,9 +251,9 @@ function Cart({ items, remove, changeQty, onCheckout }: {
   if (items.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center py-16 text-center">
-        <ShoppingBag size={28} className="text-[#F5F0E8]/15 mb-4" />
-        <p className="font-display text-lg italic text-[#F5F0E8]/30">Tu fondo está vacío</p>
-        <p className="font-body text-xs text-[#F5F0E8]/20 mt-1">Elegí una remera para apoyar el legado</p>
+        <ShoppingBag size={28} className="text-[#F5F0E8]/70 mb-4" />
+        <p className="font-display text-lg italic text-[#F5F0E8]/70">Tu fondo está vacío</p>
+        <p className="font-body text-xs text-[#F5F0E8]/70 mt-1">Elegí una remera para apoyar el legado</p>
       </div>
     );
   }
@@ -263,29 +263,29 @@ function Cart({ items, remove, changeQty, onCheckout }: {
       <div className="space-y-3 mb-6">
         {items.map(item => (
           <div key={`${item.id}-${item.color}-${item.size}`}
-            className="flex items-center gap-4 p-3 border border-[#F5F0E8]/8">
+            className="flex items-center gap-4 p-3 border border-[#F5F0E8]/[0.08]">
             <div className="w-14 h-14 relative flex-shrink-0 overflow-hidden"
               style={{ background: item.color === 'Negro' ? '#111' : '#F5F0E8' }}>
               <Image src={item.img} alt={item.name} fill className="object-cover" />
             </div>
             <div className="flex-1 min-w-0">
               <p className="font-display text-sm text-[#F5F0E8]/80 leading-snug truncate">{item.name}</p>
-              <p className="font-mono text-[9px] tracking-widest uppercase text-[#D4A017]/60 mt-0.5">
+              <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 mt-0.5">
                 {item.color} · {item.size}
               </p>
             </div>
             <div className="flex items-center gap-2 flex-shrink-0">
               <button onClick={() => changeQty(item.id, item.color, item.size, -1)}
                 className="w-7 h-7 border border-[#F5F0E8]/10 flex items-center justify-center hover:border-[#D4A017]/40 transition-colors">
-                <Minus size={10} className="text-[#F5F0E8]/50" />
+                <Minus size={10} className="text-[#F5F0E8]/70" />
               </button>
               <span className="font-mono text-sm text-[#F5F0E8]/70 w-5 text-center">{item.qty}</span>
               <button onClick={() => changeQty(item.id, item.color, item.size, 1)}
                 className="w-7 h-7 border border-[#F5F0E8]/10 flex items-center justify-center hover:border-[#D4A017]/40 transition-colors">
-                <Plus size={10} className="text-[#F5F0E8]/50" />
+                <Plus size={10} className="text-[#F5F0E8]/70" />
               </button>
               <button onClick={() => remove(item.id, item.color, item.size)}
-                className="w-7 h-7 flex items-center justify-center text-[#F5F0E8]/20 hover:text-[#8B3A2A] transition-colors ml-1">
+                className="w-7 h-7 flex items-center justify-center text-[#F5F0E8]/70 hover:text-[#8B3A2A] transition-colors ml-1">
                 <Trash2 size={11} />
               </button>
             </div>
@@ -296,12 +296,12 @@ function Cart({ items, remove, changeQty, onCheckout }: {
       {/* Summary */}
       <div className="border border-[#D4A017]/20 p-4 mb-4 bg-[#D4A017]/5">
         <div className="flex justify-between items-center mb-2">
-          <span className="font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/50">Unidades</span>
+          <span className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70">Unidades</span>
           <span className="font-display text-lg text-[#F5F0E8]/80">
             {items.reduce((s, i) => s + i.qty, 0)}
           </span>
         </div>
-        <p className="font-body text-[10px] text-[#F5F0E8]/35 leading-relaxed">
+        <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">
           100% de lo recaudado va al Fondo Solidario de Becas Vallejos. Sin fines de lucro.
         </p>
       </div>
@@ -321,7 +321,7 @@ function CourseCard({ course, onEnroll }: { course: CourseItem; onEnroll: (id: s
   const isOnline = course.type === 'online';
 
   return (
-    <div className={`border transition-all duration-300 ${open ? 'border-[#D4A017]/40' : 'border-[#F5F0E8]/8 hover:border-[#D4A017]/25'}`}>
+    <div className={`border transition-all duration-300 ${open ? 'border-[#D4A017]/40' : 'border-[#F5F0E8]/[0.08] hover:border-[#D4A017]/25'}`}>
       <div className="p-5">
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-3">
@@ -329,11 +329,11 @@ function CourseCard({ course, onEnroll }: { course: CourseItem; onEnroll: (id: s
             <div className={`p-1.5 ${isOnline ? 'bg-[#1C2A3A]' : 'bg-[#2A1A08]'}`}>
               {isOnline ? <Monitor size={12} className="text-[#6BA0C8]" /> : <Users size={12} className="text-[#D4A017]" />}
             </div>
-            <span className={`font-mono text-[9px] tracking-widest uppercase ${isOnline ? 'text-[#6BA0C8]' : 'text-[#D4A017]'}`}>
+            <span className={`font-mono text-xs tracking-widest uppercase ${isOnline ? 'text-[#6BA0C8]' : 'text-[#D4A017]'}`}>
               {isOnline ? 'Online' : course.mode}
             </span>
           </div>
-          <span className="font-mono text-[9px] tracking-widest uppercase border border-[#F5F0E8]/10 text-[#F5F0E8]/25 px-2 py-0.5">
+          <span className="font-mono text-xs tracking-widest uppercase border border-[#F5F0E8]/10 text-[#F5F0E8]/70 px-2 py-0.5">
             {course.level}
           </span>
         </div>
@@ -341,15 +341,15 @@ function CourseCard({ course, onEnroll }: { course: CourseItem; onEnroll: (id: s
         <h3 className="font-display text-base text-[#F5F0E8]/90 mb-1">{course.title}</h3>
 
         <div className="flex items-center gap-1 mb-3">
-          <Clock size={9} className="text-[#F5F0E8]/25" />
-          <span className="font-mono text-[9px] tracking-widest text-[#F5F0E8]/30">{course.duration}</span>
+          <Clock size={9} className="text-[#F5F0E8]/70" />
+          <span className="font-mono text-xs tracking-widest text-[#F5F0E8]/70">{course.duration}</span>
         </div>
 
-        <p className="font-body text-xs text-[#F5F0E8]/50 leading-relaxed mb-4">{course.desc}</p>
+        <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed mb-4">{course.desc}</p>
 
         {/* Modules toggle */}
         <button onClick={() => setOpen(!open)}
-          className="font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/25 hover:text-[#D4A017] transition-colors mb-3 flex items-center gap-1">
+          className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 hover:text-[#D4A017] transition-colors mb-3 flex items-center gap-1">
           {open ? 'Ocultar contenidos' : 'Ver contenidos'}
           <ChevronRight size={9} className={`transition-transform ${open ? 'rotate-90' : ''}`} />
         </button>
@@ -358,15 +358,15 @@ function CourseCard({ course, onEnroll }: { course: CourseItem; onEnroll: (id: s
           <ul className="space-y-1.5 mb-4 border-t border-[#F5F0E8]/5 pt-3">
             {course.modules.map((m, i) => (
               <li key={i} className="flex items-start gap-2">
-                <Check size={9} className="text-[#D4A017]/50 flex-shrink-0 mt-0.5" />
-                <span className="font-body text-[10px] text-[#F5F0E8]/45">{m}</span>
+                <Check size={9} className="text-[#D4A017]/90 flex-shrink-0 mt-0.5" />
+                <span className="font-body text-xs text-[#F5F0E8]/70">{m}</span>
               </li>
             ))}
           </ul>
         )}
 
         <button onClick={() => onEnroll(course.id)}
-          className={`w-full py-2.5 font-mono text-[10px] tracking-widest uppercase border transition-all flex items-center justify-center gap-1.5 ${
+          className={`w-full py-2.5 font-mono text-xs tracking-widest uppercase border transition-all flex items-center justify-center gap-1.5 ${
             isOnline
               ? 'border-[#6BA0C8]/40 text-[#6BA0C8] hover:bg-[#6BA0C8]/10'
               : 'border-[#D4A017]/40 text-[#D4A017] hover:bg-[#D4A017]/10'
@@ -393,8 +393,8 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
     setSent(true);
   };
 
-  const inputCls = 'w-full bg-[#0D0B08] border border-[#F5F0E8]/10 focus:border-[#D4A017]/50 outline-none px-4 py-3 font-body text-sm text-[#F5F0E8]/80 placeholder-[#F5F0E8]/20 transition-colors';
-  const labelCls = 'font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/30 block mb-1.5';
+  const inputCls = 'w-full bg-[#0D0B08] border border-[#F5F0E8]/10 focus:border-[#D4A017]/50 outline-none px-4 py-3 font-body text-sm text-[#F5F0E8]/80 placeholder-[#F5F0E8]/60 transition-colors';
+  const labelCls = 'font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 block mb-1.5';
 
   if (sent) return (
     <div className="flex flex-col items-center justify-center py-16 text-center">
@@ -403,14 +403,14 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
       <p className="font-body text-xs text-[#F5F0E8]/75 max-w-xs leading-relaxed">
         La consulta todavía no salió: abrimos tu programa de correo con el mensaje listo para que lo envíes desde ahí. Si no se abrió, escribinos a ceciliaguterman@gmail.com.
       </p>
-      <button onClick={() => setSent(false)} className="mt-6 font-mono text-xs tracking-widest uppercase text-[#D4A017]/50 hover:text-[#D4A017] transition-colors">
+      <button onClick={() => setSent(false)} className="mt-6 font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 hover:text-[#D4A017] transition-colors">
         ← Volver al formulario
       </button>
     </div>
   );
 
   return (
-    <div className="grid lg:grid-cols-5 overflow-hidden border border-[#F5F0E8]/8">
+    <div className="grid lg:grid-cols-5 overflow-hidden border border-[#F5F0E8]/[0.08]">
       {/* Manuel photo panel */}
       <div className="lg:col-span-2 relative min-h-[400px] bg-[#0D0B08]">
         <Image
@@ -427,39 +427,39 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
         {/* Text on photo */}
         <div className="absolute bottom-6 left-6">
           <p className="font-display text-xl italic text-[#D4A017] leading-tight">El Estilo Vallejos</p>
-          <p className="font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/50">Modern Jazz Dance</p>
+          <p className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70">Modern Jazz Dance</p>
         </div>
       </div>
 
       {/* Form */}
       <div className="lg:col-span-3 p-8 bg-[#141210]">
-        <p className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#D4A017]/60 mb-2">
+        <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-2">
           Fondo Solidario de Becas
         </p>
         <h3 className="font-display text-2xl font-light text-[#F5F0E8]/90 mb-2">
           Vestí el legado.<br />
           <span className="italic text-[#D4A017]">Impulsá a un bailarín.</span>
         </h3>
-        <p className="font-body text-xs text-[#F5F0E8]/40 leading-relaxed mb-6">
+        <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed mb-6">
           Lo recaudado financia becas de capacitación con Cecilia Guterman y Cleria Zangari. Sin fines de lucro.
         </p>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
-              <label className={labelCls}>Nombre *</label>
-              <input required type="text" placeholder="Tu nombre" className={inputCls}
+              <label htmlFor="contacto-nombre" className={labelCls}>Nombre *</label>
+              <input id="contacto-nombre" name="nombre" autoComplete="name" required type="text" placeholder="Tu nombre" className={inputCls}
                 value={form.nombre} onChange={e => set('nombre', e.target.value)} />
             </div>
             <div>
-              <label className={labelCls}>Email *</label>
-              <input required type="email" placeholder="tu@email.com" className={inputCls}
+              <label htmlFor="contacto-email" className={labelCls}>Email *</label>
+              <input id="contacto-email" name="email" autoComplete="email" required type="email" placeholder="tu@email.com" className={inputCls}
                 value={form.email} onChange={e => set('email', e.target.value)} />
             </div>
           </div>
           <div>
-            <label className={labelCls}>¿Qué te interesa? *</label>
-            <select required className={inputCls + ' cursor-pointer'}
+            <label htmlFor="contacto-interes" className={labelCls}>¿Qué te interesa? *</label>
+            <select id="contacto-interes" name="interes" required className={inputCls + ' cursor-pointer'}
               value={form.interes} onChange={e => set('interes', e.target.value)}>
               <option value="">Seleccioná una opción</option>
               <option value="remera">Quiero una remera</option>
@@ -470,8 +470,8 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
             </select>
           </div>
           <div>
-            <label className={labelCls}>Tu historia como bailarín/a</label>
-            <textarea rows={4}
+            <label htmlFor="contacto-mensaje" className={labelCls}>Tu historia como bailarín/a</label>
+            <textarea id="contacto-mensaje" name="mensaje" rows={4}
               placeholder="Contanos quién sos, tu recorrido en la danza, y cómo llegaste hasta acá..."
               className={inputCls + ' resize-none'}
               value={form.mensaje} onChange={e => set('mensaje', e.target.value)} />
@@ -504,36 +504,36 @@ export default function DashboardPage() {
   const onlineCourses = COURSES.filter(c => c.type === 'online');
 
   return (
-    <div className="min-h-screen bg-[#1A1612]">
+    <main className="min-h-screen bg-[#1A1612]">
 
       {/* Top bar */}
-      <div className="sticky top-0 z-50 bg-[#1A1612]/96 backdrop-blur-md border-b border-[#F5F0E8]/5">
+      <div className="sticky top-0 z-50 bg-[#1A1612]/[0.96] backdrop-blur-md border-b border-[#F5F0E8]/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14">
           <div className="flex items-center gap-4">
-            <Link href="/" className="flex items-center gap-2 font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/35 hover:text-[#D4A017] transition-colors">
+            <Link href="/" className="flex items-center gap-2 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 hover:text-[#D4A017] transition-colors">
               <ArrowLeft size={10} />
               Inicio
             </Link>
-            <span className="text-[#F5F0E8]/10">·</span>
-            <div>
+            <span className="text-[#F5F0E8]/70">·</span>
+            <h1>
               <span className="font-display text-base text-[#F5F0E8]/70">
                 El Estilo <span className="text-[#D4A017]">Vallejos</span>
               </span>
-              <span className="font-mono text-[8px] tracking-widest uppercase text-[#F5F0E8]/25 block leading-none">
+              <span className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 block leading-none">
                 Dashboard
               </span>
-            </div>
+            </h1>
           </div>
 
           {/* Cart button */}
           <button onClick={() => setCartOpen(!cartOpen)}
             className={`relative flex items-center gap-2 px-4 py-2 border transition-all ${
-              cartOpen ? 'border-[#D4A017] bg-[#D4A017]/10 text-[#D4A017]' : 'border-[#F5F0E8]/10 text-[#F5F0E8]/50 hover:border-[#D4A017]/40 hover:text-[#D4A017]'
+              cartOpen ? 'border-[#D4A017] bg-[#D4A017]/10 text-[#D4A017]' : 'border-[#F5F0E8]/10 text-[#F5F0E8]/70 hover:border-[#D4A017]/40 hover:text-[#D4A017]'
             }`}>
             <ShoppingBag size={13} />
-            <span className="font-mono text-[10px] tracking-widest uppercase">Fondo</span>
+            <span className="font-mono text-xs tracking-widest uppercase">Fondo</span>
             {total > 0 && (
-              <span className="w-5 h-5 rounded-full bg-[#D4A017] text-[#1A1612] font-mono text-[9px] flex items-center justify-center font-bold">
+              <span className="w-5 h-5 rounded-full bg-[#D4A017] text-[#1A1612] font-mono text-xs flex items-center justify-center font-bold">
                 {total}
               </span>
             )}
@@ -541,16 +541,16 @@ export default function DashboardPage() {
         </div>
 
         {/* Tabs */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex gap-0 border-t border-[#F5F0E8]/5 -mb-px">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex gap-0 border-t border-[#F5F0E8]/5 -mb-px overflow-x-auto">
           {[
             { key: 'merch', label: 'Remeras', icon: <ShoppingBag size={10} /> },
             { key: 'seminarios', label: 'Seminarios', icon: <Users size={10} /> },
             { key: 'online', label: 'Formación online', icon: <Monitor size={10} /> },
             { key: 'fondo', label: 'Fondo & Contacto', icon: <Flame size={10} /> },
           ].map(t => (
-            <button key={t.key} onClick={() => setTab(t.key as any)}
-              className={`flex items-center gap-1.5 px-5 py-3 border-b-2 font-mono text-[10px] tracking-widest uppercase transition-all ${
-                tab === t.key ? 'border-[#D4A017] text-[#D4A017]' : 'border-transparent text-[#F5F0E8]/30 hover:text-[#F5F0E8]/55'
+            <button key={t.key} type="button" aria-pressed={tab === t.key} onClick={() => setTab(t.key as any)}
+              className={`flex items-center gap-1.5 shrink-0 whitespace-nowrap px-5 py-3 border-b-2 font-mono text-xs tracking-widest uppercase transition-all ${
+                tab === t.key ? 'border-[#D4A017] text-[#D4A017]' : 'border-transparent text-[#F5F0E8]/70 hover:text-[#F5F0E8]/55'
               }`}>
               {t.icon} {t.label}
             </button>
@@ -564,10 +564,10 @@ export default function DashboardPage() {
         {cartOpen && (
           <div className="mb-8 border border-[#D4A017]/30 bg-[#141210]">
             <div className="flex items-center justify-between px-6 py-4 border-b border-[#F5F0E8]/5">
-              <p className="font-mono text-[10px] tracking-widest uppercase text-[#D4A017]/70">
+              <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90">
                 Tu selección · Fondo Legado Vallejos
               </p>
-              <button onClick={() => setCartOpen(false)} className="text-[#F5F0E8]/30 hover:text-[#F5F0E8]/60 transition-colors">
+              <button type="button" aria-label="Cerrar" onClick={() => setCartOpen(false)} className="text-[#F5F0E8]/70 hover:text-[#F5F0E8]/60 transition-colors">
                 <X size={14} />
               </button>
             </div>
@@ -590,7 +590,7 @@ export default function DashboardPage() {
               <h2 className="font-display text-4xl font-light text-[#F5F0E8]/90 mb-1">
                 Tres diseños. Un solo legado.
               </h2>
-              <p className="font-body text-sm text-[#F5F0E8]/40 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 max-w-lg">
                 Elegí diseño, color y talle. Al agregar al fondo, tu consulta se envía al equipo.
               </p>
             </div>
@@ -608,7 +608,7 @@ export default function DashboardPage() {
               <h2 className="font-display text-4xl font-light text-[#F5F0E8]/90 mb-1">
                 La técnica viaja. El legado también.
               </h2>
-              <p className="font-body text-sm text-[#F5F0E8]/40 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 max-w-lg">
                 A cargo de Cecilia Guterman, Malena Palet y Fabián Mareco. Argentina y exterior.
               </p>
             </div>
@@ -628,7 +628,7 @@ export default function DashboardPage() {
               <h2 className="font-display text-4xl font-light text-[#F5F0E8]/90 mb-1">
                 El Estilo Vallejos, en cualquier parte del mundo.
               </h2>
-              <p className="font-body text-sm text-[#F5F0E8]/40 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 max-w-lg">
                 Videos de clase, tutorías en vivo y material de investigación inédito.
                 Dictados por Cecilia Guterman.
               </p>
@@ -643,8 +643,8 @@ export default function DashboardPage() {
               ].map((f, i) => (
                 <div key={i}>
                   <div className="mb-2">{f.icon}</div>
-                  <p className="font-mono text-[9px] tracking-widest uppercase text-[#6BA0C8]/70 mb-1">{f.label}</p>
-                  <p className="font-body text-xs text-[#F5F0E8]/40 leading-relaxed">{f.text}</p>
+                  <p className="font-mono text-xs tracking-widest uppercase text-[#6BA0C8]/90 mb-1">{f.label}</p>
+                  <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">{f.text}</p>
                 </div>
               ))}
             </div>
@@ -665,7 +665,7 @@ export default function DashboardPage() {
               <h2 className="font-display text-4xl font-light text-[#F5F0E8]/90 mb-1">
                 Cada remera es una beca.
               </h2>
-              <p className="font-body text-sm text-[#F5F0E8]/40 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 max-w-lg">
                 Sin fines de lucro. Todo va a financiar la formación de bailarines con Guterman y Zangari.
               </p>
             </div>
@@ -674,6 +674,6 @@ export default function DashboardPage() {
         )}
 
       </div>
-    </div>
+    </main>
   );
 }

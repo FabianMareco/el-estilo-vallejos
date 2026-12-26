@@ -64,7 +64,7 @@ export default function ResearchSection() {
             {t('subtitle')}
           </h2>
           <div className="w-16 h-px bg-gradient-to-r from-[#D4A017] to-transparent mb-8" />
-          <p className="font-body text-sm text-[#F5F0E8]/50 max-w-xl">{t('intro')}</p>
+          <p className="font-body text-sm text-[#F5F0E8]/70 max-w-xl">{t('intro')}</p>
         </div>
 
         {/* Research question */}
@@ -83,16 +83,16 @@ export default function ResearchSection() {
         <div className="grid lg:grid-cols-2 gap-16 mb-20">
           {/* Objectives */}
           <div>
-            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-8">
+            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-8">
               {t('objectives_title')}
             </p>
             <ul className="space-y-5">
               {objectives.map((obj, i) => (
                 <li key={i} className="flex items-start gap-4">
-                  <span className="font-mono text-xs text-[#D4A017]/40 mt-1 flex-shrink-0">
+                  <span className="font-mono text-xs text-[#D4A017]/90 mt-1 flex-shrink-0">
                     0{i + 1}
                   </span>
-                  <p className="font-body text-sm text-[#F5F0E8]/65 leading-relaxed">{obj}</p>
+                  <p className="font-body text-sm text-[#F5F0E8]/70 leading-relaxed">{obj}</p>
                 </li>
               ))}
             </ul>
@@ -100,7 +100,7 @@ export default function ResearchSection() {
 
           {/* CCC Context */}
           <div className="space-y-6">
-            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60">
+            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90">
               Contexto Institucional
             </p>
             <div className="space-y-4">
@@ -118,10 +118,10 @@ export default function ResearchSection() {
                 { label: 'Institución', value: 'Universidad Nacional de las Artes (UNA)' },
               ].map((item, i) => (
                 <div key={i} className="flex gap-4 border-b border-[#F5F0E8]/5 pb-4">
-                  <span className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/25 w-24 flex-shrink-0">
+                  <span className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 w-24 flex-shrink-0">
                     {item.label}
                   </span>
-                  <span className="font-body text-sm text-[#F5F0E8]/65">{item.value}</span>
+                  <span className="font-body text-sm text-[#F5F0E8]/70">{item.value}</span>
                 </div>
               ))}
             </div>
@@ -130,7 +130,7 @@ export default function ResearchSection() {
 
         {/* Documents */}
         <div>
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-8">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-8">
             {t('documents_title')}
           </p>
           <div className="space-y-2">
@@ -140,25 +140,25 @@ export default function ResearchSection() {
                 href={`https://docs.google.com/document/d/${doc.id}/view`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-6 p-5 border border-[#F5F0E8]/8 hover:border-[#D4A017]/40 hover:bg-[#D4A017]/5 transition-all duration-300 group"
+                className="flex items-center gap-6 p-5 border border-[#F5F0E8]/[0.08] hover:border-[#D4A017]/40 hover:bg-[#D4A017]/5 transition-all duration-300 group"
               >
-                <span className="font-mono text-xs text-[#D4A017]/30 w-8 flex-shrink-0">
+                <span className="font-mono text-xs text-[#D4A017]/90 w-8 flex-shrink-0">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <div className="flex-1 min-w-0">
                   <div className="font-body text-sm text-[#F5F0E8]/75 group-hover:text-[#F5F0E8] transition-colors truncate">
                     {doc.title}
                   </div>
-                  <div className="font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/25 mt-1">
+                  <div className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 mt-1">
                     {doc.authors}
                   </div>
                 </div>
                 <div className="flex items-center gap-4 flex-shrink-0">
-                  <span className="font-mono text-xs text-[#D4A017]/50 border border-[#D4A017]/20 px-2 py-1">
+                  <span className="font-mono text-xs text-[#D4A017]/90 border border-[#D4A017]/20 px-2 py-1">
                     {doc.type}
                   </span>
-                  <span className="font-mono text-xs text-[#F5F0E8]/25">{doc.year}</span>
-                  <span className="font-mono text-xs text-[#D4A017]/40 group-hover:text-[#D4A017] transition-colors">
+                  <span className="font-mono text-xs text-[#F5F0E8]/70">{doc.year}</span>
+                  <span className="font-mono text-xs text-[#D4A017]/90 group-hover:text-[#D4A017] transition-colors">
                     →
                   </span>
                 </div>
@@ -168,15 +168,15 @@ export default function ResearchSection() {
         </div>
 
         {/* Essay CTA */}
-        <div className="mt-16 border border-[#D4A017]/20 bg-[#D4A017]/4 p-8 grid sm:grid-cols-3 gap-6 items-center">
+        <div className="mt-16 border border-[#D4A017]/20 bg-[#D4A017]/[0.04] p-8 grid sm:grid-cols-3 gap-6 items-center">
           <div className="sm:col-span-2">
-            <p className="font-mono text-[9px] tracking-[0.3em] uppercase text-[#D4A017]/60 mb-2">
+            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-2">
               Análisis filosófico · Lectura académica
             </p>
             <h3 className="font-display text-2xl font-light text-[#F5F0E8]/90 mb-2">
               Después de la orgía y antes del cuerpo
             </h3>
-            <p className="font-body text-sm text-[#F5F0E8]/45 leading-relaxed">
+            <p className="font-body text-sm text-[#F5F0E8]/70 leading-relaxed">
               Baudrillard, el simulacro y la resistencia de la técnica Vallejos. Un ensayo que debate
               por qué el Estilo Vallejos es la respuesta filosófica más contundente al diagnóstico
               posmoderno.
@@ -185,7 +185,7 @@ export default function ResearchSection() {
           <div className="flex sm:justify-end">
             <a
               href="/ensayo"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-[#D4A017] text-[#1A1612] font-mono text-[10px] tracking-widest uppercase hover:bg-[#F0C842] transition-colors group"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-[#D4A017] text-[#1A1612] font-mono text-xs tracking-widest uppercase hover:bg-[#F0C842] transition-colors group"
             >
               Leer ensayo
               <span className="group-hover:translate-x-0.5 transition-transform">→</span>

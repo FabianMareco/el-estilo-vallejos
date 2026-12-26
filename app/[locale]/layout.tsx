@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Cormorant_Garamond, Karla, Space_Mono } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -46,6 +46,17 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: '#1A1612',
+  colorScheme: 'dark',
+};
+
+const SKIP: Record<string, string> = {
+  es: 'Ir al contenido',
+  en: 'Skip to content',
+  pt: 'Ir para o conteúdo',
+};
+
 export default async function RootLayout({
   children,
   params,
@@ -61,8 +72,9 @@ export default async function RootLayout({
   return (
     <html lang={locale} className={`${cormorant.variable} ${karla.variable} ${spaceMono.variable}`}>
       <body>
+        <a href="#contenido" className="skip-link">{SKIP[locale]}</a>
         <NextIntlClientProvider messages={messages}>
-          {children}
+          <div id="contenido" tabIndex={-1} style={{ outline: 'none' }}>{children}</div>
         </NextIntlClientProvider>
       </body>
     </html>

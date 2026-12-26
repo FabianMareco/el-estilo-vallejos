@@ -30,7 +30,7 @@ const INSTRUCTORS = [
     role: 'Docente · Investigador',
     title: 'Alumno técnica Vallejos · Co-investigador del legado · UNA',
     bio: 'Formado en la técnica Vallejos, co-investigador del proyecto de preservación del legado en el Centro Cultural de la Cooperación. Su práctica docente está profundamente marcada por los conceptos de tono, transición, precisión y musicalidad que definen el estilo único del Maestro Manuel Vallejos.',
-    color: '#8B5E3C',
+    color: '#C08A5C',
     initial: 'FM',
   },
 ];
@@ -140,7 +140,7 @@ const PILLARS = [
 function InstructorCard({ inst }: { inst: typeof INSTRUCTORS[0] }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="border border-[#F5F0E8]/8 hover:border-[#D4A017]/25 transition-all duration-300">
+    <div className="border border-[#F5F0E8]/[0.08] hover:border-[#D4A017]/25 transition-all duration-300">
       <div className="p-6">
         <div className="flex items-start gap-4 mb-4">
           {/* Avatar circle */}
@@ -154,21 +154,21 @@ function InstructorCard({ inst }: { inst: typeof INSTRUCTORS[0] }) {
           </div>
           <div>
             <h3 className="font-display text-xl text-[#F5F0E8]/90">{inst.name}</h3>
-            <p className="font-mono text-[10px] tracking-widest uppercase mt-0.5" style={{ color: inst.color }}>
+            <p className="font-mono text-xs tracking-widest uppercase mt-0.5" style={{ color: inst.color }}>
               {inst.role}
             </p>
-            <p className="font-body text-xs text-[#F5F0E8]/35 mt-1 leading-snug">{inst.title}</p>
+            <p className="font-body text-xs text-[#F5F0E8]/70 mt-1 leading-snug">{inst.title}</p>
           </div>
         </div>
         <button
           onClick={() => setOpen(!open)}
-          className="flex items-center gap-1.5 font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/30 hover:text-[#D4A017] transition-colors"
+          className="flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 hover:text-[#D4A017] transition-colors"
         >
           {open ? 'Menos' : 'Leer más'}
           {open ? <ChevronUp size={10} /> : <ChevronDown size={10} />}
         </button>
         {open && (
-          <p className="font-body text-xs text-[#F5F0E8]/55 leading-relaxed mt-4 border-t border-[#F5F0E8]/5 pt-4">
+          <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed mt-4 border-t border-[#F5F0E8]/5 pt-4">
             {inst.bio}
           </p>
         )}
@@ -185,41 +185,46 @@ function ModalityCard({ mod, selected, onSelect }: {
 }) {
   return (
     <div
+      role="button"
+      tabIndex={0}
+      aria-pressed={selected}
+      aria-label={mod.title}
+      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(); } }}
       onClick={onSelect}
       className={`cursor-pointer border transition-all duration-300 ${
         selected
           ? 'border-[#D4A017] bg-[#D4A017]/5'
-          : 'border-[#F5F0E8]/8 hover:border-[#D4A017]/30'
+          : 'border-[#F5F0E8]/[0.08] hover:border-[#D4A017]/30'
       }`}
     >
       <div className="p-5">
         <div className="flex items-start justify-between mb-3">
-          <span className="text-xl text-[#D4A017]/50">{mod.icon}</span>
+          <span className="text-xl text-[#D4A017]/90">{mod.icon}</span>
           {selected && (
-            <span className="font-mono text-[9px] tracking-widest uppercase bg-[#D4A017]/20 text-[#D4A017] px-2 py-0.5">
+            <span className="font-mono text-xs tracking-widest uppercase bg-[#D4A017]/20 text-[#D4A017] px-2 py-0.5">
               Seleccionado
             </span>
           )}
         </div>
         <h3 className="font-display text-lg text-[#F5F0E8]/90 mb-1">{mod.title}</h3>
         <div className="flex flex-wrap gap-x-4 gap-y-1 mb-3">
-          <span className="flex items-center gap-1 font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/30">
+          <span className="flex items-center gap-1 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70">
             <Clock size={9} /> {mod.duration}
           </span>
-          <span className="flex items-center gap-1 font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/30">
+          <span className="flex items-center gap-1 font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70">
             <Users size={9} /> {mod.participants}
           </span>
         </div>
-        <p className="font-body text-xs text-[#F5F0E8]/50 leading-relaxed mb-4">{mod.description}</p>
+        <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed mb-4">{mod.description}</p>
         <div className="space-y-1.5 border-t border-[#F5F0E8]/5 pt-4">
           {mod.includes.map((item, i) => (
             <div key={i} className="flex items-start gap-2">
-              <span className="text-[#D4A017]/50 text-xs mt-0.5 flex-shrink-0">✓</span>
-              <span className="font-body text-[10px] text-[#F5F0E8]/45">{item}</span>
+              <span className="text-[#D4A017]/90 text-xs mt-0.5 flex-shrink-0">✓</span>
+              <span className="font-body text-xs text-[#F5F0E8]/70">{item}</span>
             </div>
           ))}
         </div>
-        <p className="font-mono text-[9px] tracking-widest uppercase text-[#D4A017]/50 mt-4 pt-3 border-t border-[#F5F0E8]/5">
+        <p className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 mt-4 pt-3 border-t border-[#F5F0E8]/5">
           Ideal para: {mod.ideal}
         </p>
       </div>
@@ -263,7 +268,7 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
         </p>
         <button
           onClick={() => setSent(false)}
-          className="mt-8 font-mono text-xs tracking-widest uppercase text-[#D4A017]/50 hover:text-[#D4A017] transition-colors"
+          className="mt-8 font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 hover:text-[#D4A017] transition-colors"
         >
           ← Volver al formulario
         </button>
@@ -271,34 +276,34 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
     );
   }
 
-  const inputCls = 'w-full bg-[#1C1409] border border-[#F5F0E8]/10 focus:border-[#D4A017]/50 outline-none px-4 py-3 font-body text-sm text-[#F5F0E8]/80 placeholder-[#F5F0E8]/20 transition-colors';
-  const labelCls = 'font-mono text-[10px] tracking-widest uppercase text-[#F5F0E8]/30 block mb-1.5';
+  const inputCls = 'w-full bg-[#1C1409] border border-[#F5F0E8]/10 focus:border-[#D4A017]/50 outline-none px-4 py-3 font-body text-sm text-[#F5F0E8]/80 placeholder-[#F5F0E8]/60 transition-colors';
+  const labelCls = 'font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 block mb-1.5';
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>Nombre y apellido *</label>
-          <input required type="text" placeholder="Tu nombre completo" className={inputCls}
+          <label htmlFor="sem-nombre" className={labelCls}>Nombre y apellido *</label>
+          <input id="sem-nombre" name="nombre" autoComplete="name" required type="text" placeholder="Tu nombre completo" className={inputCls}
             value={form.nombre} onChange={e => set('nombre', e.target.value)} />
         </div>
         <div>
-          <label className={labelCls}>Email *</label>
-          <input required type="email" placeholder="tu@email.com" className={inputCls}
+          <label htmlFor="sem-email" className={labelCls}>Email *</label>
+          <input id="sem-email" name="email" autoComplete="email" required type="email" placeholder="tu@email.com" className={inputCls}
             value={form.email} onChange={e => set('email', e.target.value)} />
         </div>
       </div>
 
       <div>
-        <label className={labelCls}>Institución / Estudio / Organización</label>
-        <input type="text" placeholder="Nombre de tu estudio, escuela o institución" className={inputCls}
+        <label htmlFor="sem-institucion" className={labelCls}>Institución / Estudio / Organización</label>
+        <input id="sem-institucion" name="institucion" autoComplete="organization" type="text" placeholder="Nombre de tu estudio, escuela o institución" className={inputCls}
           value={form.institucion} onChange={e => set('institucion', e.target.value)} />
       </div>
 
       {/* Destination toggle */}
       <div>
-        <label className={labelCls}>¿Dónde te gustaría el seminario? *</label>
-        <div className="flex gap-0">
+        <p id="sem-destino" className={labelCls}>¿Dónde te gustaría el seminario? *</p>
+        <div className="flex gap-0" role="group" aria-labelledby="sem-destino">
           {[
             { val: 'argentina', label: '🇦🇷  Argentina' },
             { val: 'internacional', label: '🌍  Internacional' },
@@ -306,11 +311,12 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
             <button
               key={opt.val}
               type="button"
+              aria-pressed={form.destino === opt.val}
               onClick={() => set('destino', opt.val)}
               className={`flex-1 py-3 font-mono text-xs tracking-widest uppercase border transition-all ${
                 form.destino === opt.val
                   ? 'bg-[#D4A017]/15 border-[#D4A017]/60 text-[#D4A017]'
-                  : 'bg-transparent border-[#F5F0E8]/10 text-[#F5F0E8]/35 hover:border-[#F5F0E8]/25'
+                  : 'bg-transparent border-[#F5F0E8]/10 text-[#F5F0E8]/70 hover:border-[#F5F0E8]/25'
               }`}
             >
               {opt.label}
@@ -321,14 +327,14 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
 
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>Ciudad</label>
-          <input type="text" placeholder="Tu ciudad" className={inputCls}
+          <label htmlFor="sem-ciudad" className={labelCls}>Ciudad</label>
+          <input id="sem-ciudad" name="ciudad" autoComplete="address-level2" type="text" placeholder="Tu ciudad" className={inputCls}
             value={form.ciudad} onChange={e => set('ciudad', e.target.value)} />
         </div>
         {form.destino === 'argentina' ? (
           <div>
-            <label className={labelCls}>Provincia / Región *</label>
-            <select required className={inputCls + ' cursor-pointer'}
+            <label htmlFor="sem-region" className={labelCls}>Provincia / Región *</label>
+            <select id="sem-region" name="region" autoComplete="address-level1" required className={inputCls + ' cursor-pointer'}
               value={form.region} onChange={e => set('region', e.target.value)}>
               <option value="">Seleccioná tu provincia</option>
               {ARGENTINA_REGIONS.map(r => <option key={r} value={r}>{r}</option>)}
@@ -336,16 +342,16 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
           </div>
         ) : (
           <div>
-            <label className={labelCls}>País *</label>
-            <input required type="text" placeholder="Tu país" className={inputCls}
+            <label htmlFor="sem-pais" className={labelCls}>País *</label>
+            <input id="sem-pais" name="pais" autoComplete="country-name" required type="text" placeholder="Tu país" className={inputCls}
               value={form.pais} onChange={e => set('pais', e.target.value)} />
           </div>
         )}
       </div>
 
       <div>
-        <label className={labelCls}>Modalidad de interés</label>
-        <select className={inputCls + ' cursor-pointer'}
+        <label htmlFor="sem-modalidad" className={labelCls}>Modalidad de interés</label>
+        <select id="sem-modalidad" name="modalidad" className={inputCls + ' cursor-pointer'}
           value={form.modalidad} onChange={e => set('modalidad', e.target.value)}>
           <option value="">¿Qué formato te interesa?</option>
           {MODALITIES.map(m => <option key={m.id} value={m.title}>{m.title}</option>)}
@@ -354,9 +360,9 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
       </div>
 
       <div>
-        <label className={labelCls}>Mensaje</label>
+        <label htmlFor="sem-mensaje" className={labelCls}>Mensaje</label>
         <textarea
-          rows={4}
+          id="sem-mensaje" name="mensaje" rows={4}
           placeholder="Contanos sobre tu contexto, cantidad estimada de participantes, fechas tentativas, o cualquier consulta..."
           className={inputCls + ' resize-none'}
           value={form.mensaje}
@@ -372,7 +378,7 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
         <Send size={14} className="group-hover:translate-x-0.5 transition-transform" />
       </button>
 
-      <p className="font-mono text-[9px] tracking-widest text-[#F5F0E8]/20 text-center">
+      <p className="font-mono text-xs tracking-widest text-[#F5F0E8]/70 text-center">
         También podés escribirnos directamente a ceciliaguterman@gmail.com
       </p>
     </form>
@@ -399,14 +405,14 @@ export default function SeminariosSection() {
           <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017] mb-4">
             07 — Seminarios
           </p>
-          <h2 className="font-display text-[clamp(3rem,7vw,6rem)] font-light text-[#F5F0E8] leading-none mb-2">
-            La técnica viaja.
-          </h2>
-          <h2 className="font-display text-[clamp(3rem,7vw,6rem)] font-light leading-none mb-6" style={{ background: 'linear-gradient(135deg, #D4A017 0%, #F0C842 60%, #B8860B 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
+          <h2><span className="block font-display text-[clamp(3rem,7vw,6rem)] font-light text-[#F5F0E8] leading-none mb-2">
+            La técnica viaja.{' '}
+          </span>
+          <span className="block font-display text-[clamp(3rem,7vw,6rem)] font-light leading-none mb-6" style={{ background: 'linear-gradient(135deg, #D4A017 0%, #F0C842 60%, #B8860B 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
             El legado también.
-          </h2>
+          </span></h2>
           <div className="w-16 h-px bg-gradient-to-r from-[#D4A017] to-transparent mb-8" />
-          <p className="font-body text-base text-[#F5F0E8]/55 max-w-2xl leading-relaxed">
+          <p className="font-body text-base text-[#F5F0E8]/70 max-w-2xl leading-relaxed">
             Los lineamientos puros del Maestro Manuel Vallejos disponibles en todo el país y el mundo,
             a cargo de quienes los vivieron y los siguen transmitiendo con la misma exigencia y pasión.
           </p>
@@ -416,17 +422,17 @@ export default function SeminariosSection() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-[#F5F0E8]/5 mb-24">
           {PILLARS.map((p, i) => (
             <div key={i} className="bg-[#1A1612] p-6 hover:bg-[#1F1B14] transition-colors group">
-              <div className="font-mono text-[10px] tracking-widest uppercase text-[#D4A017]/60 mb-2 group-hover:text-[#D4A017] transition-colors">
+              <div className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 mb-2 group-hover:text-[#D4A017] transition-colors">
                 {p.label}
               </div>
-              <p className="font-body text-xs text-[#F5F0E8]/45 leading-relaxed">{p.text}</p>
+              <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">{p.text}</p>
             </div>
           ))}
         </div>
 
         {/* ── Docentes ── */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-10">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-10">
             Equipo docente
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -436,10 +442,10 @@ export default function SeminariosSection() {
 
         {/* ── Modalidades ── */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-4">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-4">
             Modalidades
           </p>
-          <p className="font-body text-sm text-[#F5F0E8]/40 mb-10 max-w-xl">
+          <p className="font-body text-sm text-[#F5F0E8]/70 mb-10 max-w-xl">
             Seleccioná el formato que mejor se adapte a tu contexto. Todos incluyen las secuencias técnicas originales de la cátedra Vallejos.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -456,7 +462,7 @@ export default function SeminariosSection() {
 
         {/* ── Destinos ── */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-6">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-6">
             Destinos disponibles
           </p>
 
@@ -468,11 +474,13 @@ export default function SeminariosSection() {
             ].map(t => (
               <button
                 key={t.val}
+                type="button"
+                aria-pressed={tab === t.val}
                 onClick={() => setTab(t.val)}
                 className={`flex items-center gap-2 px-6 py-3 border font-mono text-xs tracking-widest uppercase transition-all ${
                   tab === t.val
                     ? 'border-[#D4A017] bg-[#D4A017]/10 text-[#D4A017]'
-                    : 'border-[#F5F0E8]/10 text-[#F5F0E8]/35 hover:border-[#F5F0E8]/25'
+                    : 'border-[#F5F0E8]/10 text-[#F5F0E8]/70 hover:border-[#F5F0E8]/25'
                 }`}
               >
                 {t.icon} {t.label}
@@ -482,13 +490,13 @@ export default function SeminariosSection() {
 
           {tab === 'nacional' ? (
             <div>
-              <p className="font-body text-sm text-[#F5F0E8]/45 mb-6 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 mb-6 max-w-lg">
                 Viajamos a cualquier punto del país. Sudeste, NOA, NEA, Cuyo, Patagonia — donde haya
                 un espacio y ganas de bailar con los lineamientos del Maestro.
               </p>
               <div className="flex flex-wrap gap-2">
                 {ARGENTINA_REGIONS.map(r => (
-                  <span key={r} className="font-mono text-[10px] tracking-widest uppercase px-3 py-1.5 border border-[#F5F0E8]/10 text-[#F5F0E8]/40 hover:border-[#D4A017]/30 hover:text-[#D4A017]/70 transition-colors cursor-default">
+                  <span key={r} className="font-mono text-xs tracking-widest uppercase px-3 py-1.5 border border-[#F5F0E8]/10 text-[#F5F0E8]/70 hover:border-[#D4A017]/30 hover:text-[#D4A017]/70 transition-colors cursor-default">
                     {r}
                   </span>
                 ))}
@@ -496,30 +504,30 @@ export default function SeminariosSection() {
             </div>
           ) : (
             <div>
-              <p className="font-body text-sm text-[#F5F0E8]/45 mb-8 max-w-lg">
+              <p className="font-body text-sm text-[#F5F0E8]/70 mb-8 max-w-lg">
                 La técnica Vallejos tiene alcance internacional. Estamos disponibles para viajar y
                 llevar los lineamientos del Modern Jazz Dance a cualquier rincón del mundo.
                 Consultar agenda y disponibilidad.
               </p>
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 {INTERNATIONAL.map(dest => (
-                  <div key={dest.region} className="border border-[#F5F0E8]/8 p-5 hover:border-[#D4A017]/25 transition-colors">
+                  <div key={dest.region} className="border border-[#F5F0E8]/[0.08] p-5 hover:border-[#D4A017]/25 transition-colors">
                     <div className="flex items-center gap-2 mb-3">
-                      <Globe size={12} className="text-[#D4A017]/60" />
-                      <span className="font-mono text-[10px] tracking-widest uppercase text-[#D4A017]/70">
+                      <Globe size={12} className="text-[#D4A017]/90" />
+                      <span className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90">
                         {dest.region}
                       </span>
                     </div>
-                    <p className="font-body text-xs text-[#F5F0E8]/40 leading-relaxed">
+                    <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">
                       {dest.countries}
                     </p>
                   </div>
                 ))}
               </div>
               <div className="mt-6 p-5 border border-dashed border-[#D4A017]/20 flex items-start gap-4">
-                <Calendar size={14} className="text-[#D4A017]/50 flex-shrink-0 mt-0.5" />
-                <p className="font-body text-xs text-[#F5F0E8]/45 leading-relaxed">
-                  <span className="text-[#D4A017]/70 font-medium">Consultar agenda 2025–2026.</span> Los viajes internacionales requieren coordinación previa de fechas, espacio y logística.
+                <Calendar size={14} className="text-[#D4A017]/90 flex-shrink-0 mt-0.5" />
+                <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">
+                  <span className="text-[#D4A017]/90 font-medium">Consultar agenda 2025–2026.</span> Los viajes internacionales requieren coordinación previa de fechas, espacio y logística.
                   Escribinos con al menos 60 días de anticipación para planificar juntos.
                 </p>
               </div>
@@ -532,14 +540,14 @@ export default function SeminariosSection() {
 
           {/* Left: agenda info */}
           <div className="lg:col-span-2">
-            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-6">
+            <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-6">
               Agenda & Contacto
             </p>
             <h3 className="font-display text-3xl font-light text-[#F5F0E8]/90 mb-6 leading-tight">
               Escribinos y<br />
               <span className="italic text-[#D4A017]">coordinamos juntos.</span>
             </h3>
-            <p className="font-body text-sm text-[#F5F0E8]/45 leading-relaxed mb-8">
+            <p className="font-body text-sm text-[#F5F0E8]/70 leading-relaxed mb-8">
               Cada seminario se organiza en función del contexto, el espacio disponible y la cantidad
               de participantes. No hay dos iguales — la misma técnica, siempre viva.
             </p>
@@ -552,10 +560,10 @@ export default function SeminariosSection() {
                 { icon: <Globe size={13} />, label: 'Internacional', text: 'Disponible para viajes al exterior con coordinación previa.' },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4">
-                  <div className="text-[#D4A017]/50 flex-shrink-0 mt-0.5">{item.icon}</div>
+                  <div className="text-[#D4A017]/90 flex-shrink-0 mt-0.5">{item.icon}</div>
                   <div>
-                    <div className="font-mono text-[10px] tracking-widest uppercase text-[#D4A017]/60 mb-0.5">{item.label}</div>
-                    <p className="font-body text-xs text-[#F5F0E8]/40 leading-relaxed">{item.text}</p>
+                    <div className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90 mb-0.5">{item.label}</div>
+                    <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">{item.text}</p>
                   </div>
                 </div>
               ))}
@@ -563,8 +571,8 @@ export default function SeminariosSection() {
 
             {/* Flame quote */}
             <div className="mt-10 pt-8 border-t border-[#F5F0E8]/5">
-              <Flame size={16} className="text-[#D4A017]/50 mb-3" />
-              <p className="font-display text-base italic text-[#F5F0E8]/40 leading-relaxed">
+              <Flame size={16} className="text-[#D4A017]/90 mb-3" />
+              <p className="font-display text-base italic text-[#F5F0E8]/70 leading-relaxed">
                 "No existe palabras para explicar lo que es bailar con los lineamientos del Maestro Vallejos.
                 Es un desafío sólo para valientes."
               </p>
@@ -572,11 +580,11 @@ export default function SeminariosSection() {
           </div>
 
           {/* Right: form */}
-          <div className="lg:col-span-3 border border-[#F5F0E8]/8 p-8">
+          <div className="lg:col-span-3 border border-[#F5F0E8]/[0.08] p-8">
             <div className="flex items-center justify-between mb-8">
               <p className="font-display text-xl text-[#F5F0E8]/80">Consulta de seminario</p>
               {selectedModality && (
-                <span className="font-mono text-[9px] tracking-widest uppercase bg-[#D4A017]/15 text-[#D4A017] px-2 py-1">
+                <span className="font-mono text-xs tracking-widest uppercase bg-[#D4A017]/15 text-[#D4A017] px-2 py-1">
                   {selectedModality}
                 </span>
               )}

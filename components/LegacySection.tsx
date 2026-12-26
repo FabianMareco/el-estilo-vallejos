@@ -45,24 +45,24 @@ export default function LegacySection() {
         <div className="w-16 h-px bg-gradient-to-r from-transparent via-[#D4A017] to-transparent mx-auto mb-12" />
 
         {/* Intro text */}
-        <p className="font-body text-base text-[#F5F0E8]/55 max-w-2xl mx-auto leading-relaxed mb-16">
+        <p className="font-body text-base text-[#F5F0E8]/70 max-w-2xl mx-auto leading-relaxed mb-16">
           {t('intro')}
         </p>
 
         {/* UNA info */}
         <div className="inline-block border border-[#D4A017]/25 px-8 py-6 mb-20">
-          <p className="font-display text-sm italic text-[#F5F0E8]/60 leading-relaxed max-w-xl">
+          <p className="font-display text-sm italic text-[#F5F0E8]/70 leading-relaxed max-w-xl">
             {t('una_text')}
           </p>
         </div>
 
         {/* Main quote */}
         <div className="max-w-3xl mx-auto">
-          <div className="font-display text-7xl text-[#D4A017]/10 mb-4">"</div>
+          <div className="font-display text-7xl text-[#D4A017]/90 mb-4">"</div>
           <blockquote className="font-display text-[clamp(1.4rem,3vw,2.2rem)] italic text-[#F5F0E8]/85 leading-relaxed mb-8">
             {t('quote')}
           </blockquote>
-          <cite className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/70 not-italic">
+          <cite className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 not-italic">
             {t('quote_attribution')}
           </cite>
         </div>

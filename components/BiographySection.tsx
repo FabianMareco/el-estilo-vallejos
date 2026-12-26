@@ -87,7 +87,7 @@ export default function BiographySection() {
                 <h3 className="font-display text-xl font-light text-[#D4A017] mb-3 italic">
                   {item.title}
                 </h3>
-                <p className="font-body text-[#F5F0E8]/65 leading-relaxed text-sm">{item.text}</p>
+                <p className="font-body text-[#F5F0E8]/70 leading-relaxed text-sm">{item.text}</p>
               </div>
             ))}
           </div>
@@ -100,7 +100,7 @@ export default function BiographySection() {
                 <h3 className="font-display text-xl font-light text-[#D4A017] mb-3 italic">
                   {item.title}
                 </h3>
-                <p className="font-body text-[#F5F0E8]/65 leading-relaxed text-sm">{item.text}</p>
+                <p className="font-body text-[#F5F0E8]/70 leading-relaxed text-sm">{item.text}</p>
               </div>
             ))}
           </div>
@@ -108,7 +108,7 @@ export default function BiographySection() {
 
         {/* Technical Lineage */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-8">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-8">
             Linaje Técnico
           </p>
           <div className="flex flex-wrap items-center gap-0">
@@ -128,7 +128,7 @@ export default function BiographySection() {
                   >
                     {item.name}
                   </div>
-                  <div className="font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/30 mt-0.5">
+                  <div className="font-mono text-xs tracking-widest uppercase text-[#F5F0E8]/70 mt-0.5">
                     {item.role}
                   </div>
                 </div>
@@ -142,7 +142,7 @@ export default function BiographySection() {
 
         {/* Timeline */}
         <div>
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-10">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-10">
             {t('timeline_title')}
           </p>
           <div className="relative">
@@ -153,7 +153,7 @@ export default function BiographySection() {
                   <div className="w-[90px] flex-shrink-0 text-right">
                     <span
                       className={`font-mono text-xs tracking-widest ${
-                        item.highlight ? 'text-[#D4A017]' : 'text-[#F5F0E8]/30'
+                        item.highlight ? 'text-[#D4A017]' : 'text-[#F5F0E8]/70'
                       }`}
                     >
                       {item.year}
@@ -168,7 +168,7 @@ export default function BiographySection() {
                   </div>
                   <p
                     className={`font-body text-sm leading-relaxed pb-6 ${
-                      item.highlight ? 'text-[#F5F0E8]/80' : 'text-[#F5F0E8]/45'
+                      item.highlight ? 'text-[#F5F0E8]/80' : 'text-[#F5F0E8]/70'
                     }`}
                   >
                     {item.event}

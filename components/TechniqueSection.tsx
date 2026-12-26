@@ -40,14 +40,14 @@ export default function TechniqueSection() {
             {t('subtitle')}
           </h2>
           <div className="w-16 h-px bg-gradient-to-r from-[#D4A017] to-transparent mb-8" />
-          <p className="font-display text-xl italic text-[#F5F0E8]/60 max-w-2xl leading-relaxed">
+          <p className="font-display text-xl italic text-[#F5F0E8]/70 max-w-2xl leading-relaxed">
             "{t('intro')}"
           </p>
         </div>
 
         {/* Characteristics grid */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-10">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-10">
             {t('characteristics_title')}
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[#F5F0E8]/5">
@@ -56,11 +56,11 @@ export default function TechniqueSection() {
                 key={char.id}
                 className="bg-[#1A1612] p-6 hover:bg-[#221E18] transition-colors duration-300 group"
               >
-                <div className="text-2xl text-[#D4A017]/40 mb-4 group-hover:text-[#D4A017]/70 transition-colors">
+                <div className="text-2xl text-[#D4A017]/90 mb-4 group-hover:text-[#D4A017]/70 transition-colors">
                   {icons[i]}
                 </div>
                 <h3 className="font-display text-lg font-light text-[#F0C842] mb-3">{char.title}</h3>
-                <p className="font-body text-xs text-[#F5F0E8]/50 leading-relaxed">
+                <p className="font-body text-xs text-[#F5F0E8]/70 leading-relaxed">
                   {char.description}
                 </p>
               </div>
@@ -70,10 +70,10 @@ export default function TechniqueSection() {
 
         {/* Class structure */}
         <div className="mb-24">
-          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/60 mb-4">
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#D4A017]/90 mb-4">
             {t('class_title')}
           </p>
-          <p className="font-body text-sm text-[#F5F0E8]/50 max-w-2xl leading-relaxed mb-10">
+          <p className="font-body text-sm text-[#F5F0E8]/70 max-w-2xl leading-relaxed mb-10">
             {t('class_intro')}
           </p>
           <div className="grid sm:grid-cols-2 gap-6 max-w-2xl">
@@ -86,7 +86,7 @@ export default function TechniqueSection() {
                   {level.items.map((item, i) => (
                     <li key={i} className="flex items-center gap-3">
                       <div className="w-1 h-1 rounded-full bg-[#D4A017]/50 flex-shrink-0" />
-                      <span className="font-body text-xs text-[#F5F0E8]/60">{item}</span>
+                      <span className="font-body text-xs text-[#F5F0E8]/70">{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -97,12 +97,12 @@ export default function TechniqueSection() {
 
         {/* Quote from Manuel's notebooks */}
         <div className="relative border-l-4 border-[#D4A017] pl-8 py-4 max-w-3xl">
-          <div className="font-display text-5xl text-[#D4A017]/20 absolute -top-4 left-4">"</div>
+          <div className="font-display text-5xl text-[#D4A017]/90 absolute -top-4 left-4">"</div>
           <p className="font-display text-2xl italic text-[#F5F0E8]/80 leading-relaxed mb-4">
             Las razones para bailar jazz pueden ser muy variadas, pero no podrán ser satisfechas si
             no es con un buen dominio de la técnica, que no es más que un buen dominio del cuerpo.
           </p>
-          <span className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/70">
+          <span className="font-mono text-xs tracking-widest uppercase text-[#D4A017]/90">
             — Manuel Vallejos
           </span>
         </div>

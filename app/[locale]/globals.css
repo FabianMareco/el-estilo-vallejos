@@ -21,6 +21,8 @@
 }
 
 html {
+  color-scheme: dark;
+  scroll-padding-top: 5rem;
   scroll-behavior: smooth;
 }
 
@@ -107,4 +109,44 @@ body::before {
   border: none;
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(212, 160, 23, 0.4), transparent);
+}
+
+/* Foco visible al navegar con teclado (gana a outline-none) */
+:focus-visible {
+  outline: 3px solid var(--gold-light) !important;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -5rem;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.75rem 1.25rem;
+  background: var(--gold);
+  color: var(--ebony);
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+/* Personas que piden menos movimiento en su dispositivo */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

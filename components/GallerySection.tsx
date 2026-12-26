@@ -30,15 +30,15 @@ export default function GallerySection() {
         </div>
 
         <div className="flex gap-8 mb-12">
-          <div className="flex items-center gap-2"><ImageIcon size={12} className="text-[#D4A017]/60" /><span className="font-mono text-xs tracking-widest text-[#F5F0E8]/35">{PHOTOS.length} fotografías</span></div>
-          <div className="flex items-center gap-2"><Film size={12} className="text-[#D4A017]/60" /><span className="font-mono text-xs tracking-widest text-[#F5F0E8]/35">{VIDEOS.length} videos</span></div>
+          <div className="flex items-center gap-2"><ImageIcon size={12} className="text-[#D4A017]/90" /><span className="font-mono text-xs tracking-widest text-[#F5F0E8]/70">{PHOTOS.length} fotografías</span></div>
+          <div className="flex items-center gap-2"><Film size={12} className="text-[#D4A017]/90" /><span className="font-mono text-xs tracking-widest text-[#F5F0E8]/70">{VIDEOS.length} videos</span></div>
         </div>
 
         <div className="mb-10">
-          <p className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#F5F0E8]/20 mb-4">Fotografías</p>
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#F5F0E8]/70 mb-4">Fotografías</p>
           <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-1.5">
             {FEATURED_PHOTOS.map((photo) => (
-              <Link key={photo.id} href={galleryHref} className="group relative overflow-hidden aspect-square bg-[#1C1409]">
+              <Link key={photo.id} href={galleryHref} aria-label={`Abrir galería: ${photo.title}`} className="group relative overflow-hidden aspect-square bg-[#1C1409]">
                 <img src={getThumb(photo.driveId, 250)} alt="" className="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-110" style={{ filter: 'contrast(1.05) saturate(0.75)' }} onError={(e) => { (e.target as HTMLImageElement).parentElement!.style.opacity = '0.3'; }} />
                 <div className="absolute inset-0 bg-[#D4A017]/0 group-hover:bg-[#D4A017]/15 transition-all duration-300" />
               </Link>
@@ -47,7 +47,7 @@ export default function GallerySection() {
         </div>
 
         <div className="mb-12">
-          <p className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#F5F0E8]/20 mb-4">Videos</p>
+          <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#F5F0E8]/70 mb-4">Videos</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {FEATURED_VIDEOS.map((video) => (
               <Link key={video.id} href={galleryHref} className="group relative overflow-hidden border border-[#F5F0E8]/5 hover:border-[#D4A017]/30 transition-all duration-300">
@@ -58,7 +58,7 @@ export default function GallerySection() {
                   </div>
                 </div>
                 <div className="p-2 bg-[#141210]">
-                  <p className="font-body text-[9px] text-[#F5F0E8]/45 group-hover:text-[#F5F0E8]/70 transition-colors leading-snug line-clamp-2">{video.title}</p>
+                  <p className="font-body text-xs text-[#F5F0E8]/70 group-hover:text-[#F5F0E8]/70 transition-colors leading-snug line-clamp-2">{video.title}</p>
                 </div>
               </Link>
             ))}
@@ -66,7 +66,7 @@ export default function GallerySection() {
         </div>
 
         <div className="text-center pt-8 border-t border-[#F5F0E8]/5">
-          <p className="font-display text-xl italic text-[#F5F0E8]/40 mb-6">Cada archivo es una invitación a ver el legado de Manuel en pantalla completa.</p>
+          <p className="font-display text-xl italic text-[#F5F0E8]/70 mb-6">Cada archivo es una invitación a ver el legado de Manuel en pantalla completa.</p>
           <Link href={galleryHref} className="inline-flex items-center gap-3 px-10 py-4 bg-[#D4A017] text-[#1A1612] font-body font-700 text-sm tracking-widest uppercase hover:bg-[#F0C842] transition-colors duration-300 group">
             Abrir galería completa <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
           </Link>
