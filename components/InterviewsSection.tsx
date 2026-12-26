@@ -85,6 +85,7 @@ export default function InterviewsSection() {
                 {voices[activeVoice]?.role}
               </div>
             </div>
+            <p className="font-body text-xs text-[#F5F0E8]/60 mt-6">{t('excerpt_note')}</p>
           </div>
         </div>
 

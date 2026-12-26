@@ -55,13 +55,10 @@ export const PHOTOS: MediaItem[] = [
   { id: 'p20', type: 'photo', category: 'Archivo', title: 'Día Internacional de la Danza — Chaco', driveId: '1-xAlLkj7S3m-516tXPtGY8Ic8PX_6HJ5', description: 'Día Internacional de la Danza · Instituto de Cultura Chaco' },
   { id: 'p21', type: 'photo', category: 'Archivo', title: 'Foto personal', driveId: '12uW1GB1H3KKP4ii5pjfJQyeCZrxVWYYd' },
   // Carpeta VARIOS
-  { id: 'p22', type: 'photo', category: 'Documentos', title: 'Curriculum vitae — Manuel Vallejos', driveId: '1FgI9KUlzhm8R8ebcpTEufx1nmmi87pWH', description: 'CV oficial: Steps Studio, Broadway Dance Center, Harmonic París, IUNA.' },
   { id: 'p23', type: 'photo', category: 'Documentos', title: 'IV Congreso Internacional de Danza', driveId: '1WpYYEzBoTPScIv1PoyvCUDNl3xxeW51Z', description: 'Con Laura Roatta, Adolfo Colque y referentes del jazz nacional e internacional.' },
   { id: 'p24', type: 'photo', category: 'Espectáculos', title: 'El Adagio de los Tiempos — Estela Erman / Manuel Vallejos / Adolfo Colque', driveId: '16dt9vyzb0XzzkJ92BJQ00Lq8CJMl9frg', description: 'Complejo La Plaza · Sala Pablo Picasso · Corrientes 1660' },
   { id: 'p25', type: 'photo', category: 'Archivo', title: 'Foto archivo', driveId: '1zRKGKQfwdJ3lO73RDh6E2KbDz8J-Z8jw' },
   { id: 'p26', type: 'photo', category: 'Archivo', title: 'Foto archivo', driveId: '14UEuHOyp_mMNC-mvHzb2gqKSO3dpHeYe' },
-  // Certificado Sandra Mirley (en carpeta ENTREVISTAS)
-  { id: 'p27', type: 'photo', category: 'Documentos', title: 'Certificado — Sandra Mirley Rodríguez', driveId: '12A-gH8vrFiGABbr7y4zWQKxHMV9Ck4Ek', description: 'Constancia firmada por Manuel Vallejos, 2007. Danao Jazz · Av. Córdoba 1342.' },
 ];
 
 // ──────────────────────────────────────────────

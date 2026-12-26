@@ -88,36 +88,37 @@
     "title": "Testimonials",
     "subtitle": "The voices of those who shared his art",
     "intro": "Over 47 interviews with students, colleagues, teachers and family. A mosaic of memories that reconstructs the Master through love and admiration.",
+    "excerpt_note": "Excerpts from the research team’s interviews, translated from Spanish. […] marks a cut.",
     "voices": [
       {
         "name": "Cecilia Guterman",
         "role": "Disciple / UNA Jazz I and II Teacher",
-        "quote": "In 1996 my mind exploded watching his class and I said: I want to be doing that class. I never left."
+        "quote": "My mind was blown and I said I want to be doing that class. I never left again."
       },
       {
         "name": "Cleria Zangari",
         "role": "Disciple / UNA Jazz III and IV Teacher",
-        "quote": "His overwhelming personality, his rigor, his clarity, his flight, his interest in having the person incorporate knowledge and take it to an expressive field made him a Master trainer."
+        "quote": "His overwhelming personality, his rigor, his clarity, his flight, his interest and insistence that the person take in the knowledge and carry it into an expressive field, his methodology made him a point of reference, a “formative Master”."
       },
       {
         "name": "Noemí Coelho",
         "role": "Teacher / Pioneer of Modern Jazz in Argentina",
-        "quote": "His discipline and vocation made me give him private classes and talks because I saw in him a future as a teacher. He joined our Modern Jazz Ballet of wide repercussion."
+        "quote": "His discipline and vocation also led me to give him private classes and talks because I saw in him a future as a teacher […] he was also a member of our Modern Jazz Ballet, which had wide repercussion in our field."
       },
       {
         "name": "Valerio Cesio",
         "role": "University Professor / Art Curator",
-        "quote": "As a critic and curator I only address four people from all of Argentine dance as 'Master'. He is one of them."
+        "quote": "As a critic and curator I only address as “Maestro” four professionals in all of Argentine dance, he is one of them, and I always refer to him as Mtro. Vallejos."
       },
       {
         "name": "Laura Roatta",
         "role": "Modern Jazz Ballet Colleague",
-        "quote": "Manuel gave me security. He was very well grounded on stage and that gave me calm. I have wonderful memories of so many years sharing stages."
+        "quote": "Manuel gave me confidence […] he had great presence on stage […] and that gave me calm too, so I think I have wonderful memories of so many years of having shared stages."
       },
       {
         "name": "Mirtha Lima",
         "role": "Disciple / Teacher in Formosa",
-        "quote": "His classes transported me to another reality. In them I not only learned to dance, but learned to live a profession that would be part of my entire existence."
+        "quote": "His classes transported me to another reality, in them I not only learned to dance but learned to live a profession that would be part of my entire existence."
       }
     ]
   },

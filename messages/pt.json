@@ -88,36 +88,37 @@
     "title": "Testemunhos",
     "subtitle": "As vozes de quem compartilhou sua arte",
     "intro": "Mais de 47 entrevistas com alunos, colegas, professores e familiares. Um mosaico de memórias que reconstrói o Mestre através do amor e da admiração.",
+    "excerpt_note": "Trechos das entrevistas da equipe de pesquisa, traduzidos do espanhol. […] indica um corte.",
     "voices": [
       {
         "name": "Cecilia Guterman",
         "role": "Discípula / Professora UNA Jazz I e II",
-        "quote": "Em 1996 minha cabeça explodiu ao ver sua aula e disse: quero estar fazendo essa aula. Nunca mais fui embora."
+        "quote": "Minha cabeça explodiu e eu disse quero estar fazendo essa aula. Nunca mais fui embora."
       },
       {
         "name": "Cleria Zangari",
         "role": "Discípula / Professora UNA Jazz III e IV",
-        "quote": "Sua personalidade avassaladora, sua exigência, sua clareza, seu voo, seu interesse em que a pessoa incorporasse o conhecimento e o levasse a um campo expressivo fizeram dele um Mestre formador."
+        "quote": "Sua personalidade avassaladora, sua exigência, sua clareza, seu voo, seu interesse e insistência em que a pessoa incorporasse o conhecimento e o levasse a um campo expressivo, sua metodologia fizeram dele uma referência, um “Mestre formador”."
       },
       {
         "name": "Noemí Coelho",
         "role": "Professora / Pioneira do Modern Jazz na Argentina",
-        "quote": "Sua disciplina e vocação me levaram a dar-lhe aulas e conversas particulares porque vi nele um futuro como professor. Integrou nosso Modern Jazz Ballet de ampla repercussão."
+        "quote": "Sua disciplina e vocação fizeram com que, além disso, eu lhe desse aulas e conversas particulares porque vi nele um futuro como professor […] também integrou nosso Modern Jazz Ballet, de ampla repercussão em nosso meio."
       },
       {
         "name": "Valerio Cesio",
         "role": "Professor Universitário / Curador de Arte",
-        "quote": "Como crítico e curador só trato de 'Mestre' a quatro pessoas de toda a dança argentina. Ele é um deles."
+        "quote": "Como crítico e curador só trato de “Mestre” quatro pessoas profissionais de toda a dança argentina, ele é uma delas, e me refiro sempre a ele como Mtro. Vallejos."
       },
       {
         "name": "Laura Roatta",
         "role": "Companheira do Modern Jazz Ballet",
-        "quote": "Manuel me transmitia segurança. Estava muito bem plantado cenicamente e isso me dava tranquilidade. Tenho memórias maravilhosas de tantos anos compartilhando palcos."
+        "quote": "Manuel me transmitia segurança […] estava muito bem plantado cenicamente […] e isso também me dava tranquilidade, então acho que tenho memórias maravilhosas de tantos anos de ter compartilhado palcos."
       },
       {
         "name": "Mirtha Lima",
         "role": "Discípula / Professora em Formosa",
-        "quote": "Suas aulas me transportavam para outra realidade. Nelas não só aprendi a dançar, mas aprendi a viver uma profissão que seria parte de toda a minha existência."
+        "quote": "Suas aulas me transportavam para outra realidade, nelas não só aprendia a dançar mas aprendia a viver uma profissão que seria parte de toda a minha existência."
       }
     ]
   },

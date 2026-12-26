@@ -1,9 +1,7 @@
 'use client';
 import { useState } from 'react';
 import {
-  MapPin, Clock, Users, Globe, Calendar, Send,
-  CheckCircle, ChevronDown, ChevronUp, ArrowRight, Flame
-} from 'lucide-react';
+  MapPin, Clock, Users, Globe, Calendar, Send, ChevronDown, ChevronUp, ArrowRight, Flame, Mail } from 'lucide-react';
 
 // ── DATA ──────────────────────────────────────────────────────
 
@@ -257,17 +255,17 @@ function ContactForm({ selectedModality }: { selectedModality: string }) {
     return (
       <div className="flex flex-col items-center justify-center py-20 text-center">
         <div className="w-16 h-16 rounded-full border border-[#D4A017]/40 flex items-center justify-center mb-6">
-          <CheckCircle size={28} className="text-[#D4A017]" />
+          <Mail size={28} className="text-[#D4A017]" />
         </div>
-        <p className="font-display text-3xl italic text-[#F5F0E8]/80 mb-3">¡Gracias!</p>
-        <p className="font-body text-sm text-[#F5F0E8]/45 max-w-xs leading-relaxed">
-          Tu consulta fue enviada. Nos pondremos en contacto a la brevedad para coordinar agenda y detalles.
+        <p className="font-display text-3xl italic text-[#F5F0E8]/80 mb-3">Falta un paso</p>
+        <p className="font-body text-sm text-[#F5F0E8]/75 max-w-xs leading-relaxed">
+          La consulta todavía no salió: abrimos tu programa de correo con el mensaje listo para que lo envíes desde ahí. Si no se abrió, escribinos a ceciliaguterman@gmail.com.
         </p>
         <button
           onClick={() => setSent(false)}
           className="mt-8 font-mono text-xs tracking-widest uppercase text-[#D4A017]/50 hover:text-[#D4A017] transition-colors"
         >
-          Nueva consulta →
+          ← Volver al formulario
         </button>
       </div>
     );

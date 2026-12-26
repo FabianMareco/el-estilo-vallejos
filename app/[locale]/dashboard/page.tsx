@@ -6,8 +6,7 @@ import Image from 'next/image';
 import {
   ArrowLeft, ShoppingBag, BookOpen, Monitor, Flame,
   Plus, Minus, Trash2, ChevronRight, Check, X,
-  Play, Clock, Users, Globe, Calendar, Send, CheckCircle
-} from 'lucide-react';
+  Play, Clock, Users, Globe, Calendar, Send, Mail } from 'lucide-react';
 
 // ── TYPES ─────────────────────────────────────────────────────
 type CartItem = {
@@ -399,13 +398,13 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
 
   if (sent) return (
     <div className="flex flex-col items-center justify-center py-16 text-center">
-      <CheckCircle size={28} className="text-[#D4A017] mb-4" />
-      <p className="font-display text-2xl italic text-[#F5F0E8]/80 mb-2">¡Gracias!</p>
-      <p className="font-body text-xs text-[#F5F0E8]/40 max-w-xs leading-relaxed">
-        Tu consulta fue enviada al Fondo Legado Vallejos.
+      <Mail size={28} className="text-[#D4A017] mb-4" />
+      <p className="font-display text-2xl italic text-[#F5F0E8]/80 mb-2">Falta un paso</p>
+      <p className="font-body text-xs text-[#F5F0E8]/75 max-w-xs leading-relaxed">
+        La consulta todavía no salió: abrimos tu programa de correo con el mensaje listo para que lo envíes desde ahí. Si no se abrió, escribinos a ceciliaguterman@gmail.com.
       </p>
       <button onClick={() => setSent(false)} className="mt-6 font-mono text-xs tracking-widest uppercase text-[#D4A017]/50 hover:text-[#D4A017] transition-colors">
-        Nueva consulta →
+        ← Volver al formulario
       </button>
     </div>
   );
