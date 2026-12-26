@@ -43,7 +43,7 @@ export default function Navigation() {
               Manuel <span className="text-[#D4A017]">Vallejos</span>
             </span>
             <span className="font-mono text-[8px] tracking-[0.3em] uppercase text-[#F5F0E8]/30 block">
-              Método · Modern Jazz Dance
+              El Estilo Vallejos · Modern Jazz Dance
             </span>
           </div>
         </Link>

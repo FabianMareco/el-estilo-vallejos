@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 
 export const metadata = {
-  title: 'Después de la orgía y el Método Vallejos — Análisis filosófico',
-  description: 'Análisis filosófico comparado: Jean Baudrillard y el legado metodológico del Modern Jazz Dance de Manuel Vallejos.',
+  title: 'Después de la orgía y el Estilo Vallejos — Análisis filosófico',
+  description: 'Análisis filosófico comparado: Jean Baudrillard y el legado de Manuel Vallejos en la danza jazz.',
 };
 
 export default function EnsayoPage() {
@@ -29,7 +29,7 @@ export default function EnsayoPage() {
         {/* Eyebrow */}
         <div className="mb-10">
           <p className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#D4A017]/60 mb-2">
-            Proyecto "Método Vallejos: su legado metodológico del Modern Jazz Dance"
+            Proyecto "Manuel Vallejos: su legado metodológico del Modern Jazz Dance"
           </p>
           <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#F5F0E8]/25">
             CCC / Universidad Nacional de las Artes · Buenos Aires, 2025–2026
@@ -87,7 +87,7 @@ export default function EnsayoPage() {
                 Aquí es donde la técnica de Manuel Vallejos emerge no simplemente como pedagogía, sino como posición filosófica, aunque nunca haya sido enunciada en esos términos. Vallejos, cuya formación pasó por Noemí Coelho, Paul Steffens y la herencia directa de Matt Mattox —discípulo de Jack Cole—, desarrolló un sistema que insiste con radicalidad en la irreductibilidad del cuerpo real frente a cualquier representación de él.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
-                El concepto central de su metodología —el <em className="text-[#F0C842]">tono alto</em>, la exigencia de <em>"poner el cuerpo"</em>, la precisión milimétrica en los recorridos del espacio— no es simplemente una exigencia técnica. Es, en términos filosóficos, una afirmación ontológica: <em>el cuerpo no puede ser simulado</em>. No se puede fingir un battement limpio. No se puede representar la fluidez de una transición entre pasos complejos si el cuerpo no la ha incorporado como memoria muscular. En el jazz del Método Vallejos, el cuerpo debe <em>ser</em> lo que hace; la brecha entre signo y referente que Baudrillard diagnostica como constitutiva del hiperreal queda clausurada por la exigencia técnica misma.
+                El concepto central de su enseñanza —el <em className="text-[#F0C842]">tono alto</em>, la exigencia de <em>"poner el cuerpo"</em>, la precisión milimétrica en los recorridos del espacio— no es simplemente una exigencia técnica. Es, en términos filosóficos, una afirmación ontológica: <em>el cuerpo no puede ser simulado</em>. No se puede fingir un battement limpio. No se puede representar la fluidez de una transición entre pasos complejos si el cuerpo no la ha incorporado como memoria muscular. En el jazz del Estilo Vallejos, el cuerpo debe <em>ser</em> lo que hace; la brecha entre signo y referente que Baudrillard diagnostica como constitutiva del hiperreal queda clausurada por la exigencia técnica misma.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
                 Matt Mattox, precursor directo del linaje en que Vallejos se inscribe, formuló esto con exactitud cuando describió el origen de su técnica: <em>"Fui a casa, dibujé una línea en un papel en blanco. El cuerpo es una línea recta y podés hacer todo con él."</em> Esta imagen —el cuerpo como línea, como realidad geométrica antes que como representación— es exactamente la inversión del programa baudrillardiano. Donde Baudrillard ve el colapso de lo real en el mapa que lo precede, Mattox y Vallejos proponen el cuerpo como aquello que ningún mapa puede preceder.
@@ -102,7 +102,7 @@ export default function EnsayoPage() {
             </h2>
             <div className="space-y-5">
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
-                Baudrillard lamenta la muerte del acontecimiento en la era de su reproductibilidad total. La imagen, la pantalla, el archivo digital devoran la singularidad del momento. Este es precisamente el punto de mayor tensión con el Método Vallejos, y también, paradójicamente, su mayor urgencia contemporánea.
+                Baudrillard lamenta la muerte del acontecimiento en la era de su reproductibilidad total. La imagen, la pantalla, el archivo digital devoran la singularidad del momento. Este es precisamente el punto de mayor tensión con el Estilo Vallejos, y también, paradójicamente, su mayor urgencia contemporánea.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
                 La cátedra de Técnica de Jazz en la UNA, tal como Vallejos la concibió y como Cecilia Guterman y Cleria Zangari la continúan, es por estructura irreproducible. Nace y muere cada cuatrimestre. Sus investigadoras lo formulan con precisión: <em>"su técnica exigente nace y muere cada cuatrimestre."</em> Esta temporalidad no es una limitación sino una condición de posibilidad. La técnica no puede ser descargada, no puede ser consumida como contenido: debe ser vivida en el cuerpo, frente a un docente que mira, corrige, exige.
@@ -134,7 +134,7 @@ export default function EnsayoPage() {
                 Existe una cita que circula entre quienes aprendieron con Vallejos y que condensa todo: <em>"Se puede oír, sentir y ver, pero es muy difícil de definir."</em> Vallejos la aplicaba a la danza jazz en general, pero al hacerla suya la convertía también en la descripción de su propia pedagogía.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
-                Baudrillard diagnostica el mundo contemporáneo como aquel en que todo puede ser definido, clasificado, reproducido, simulado. La respuesta del Método Vallejos —si se la lee como respuesta filosófica implícita— es que hay una zona del cuerpo que se sustrae a la definición no por vaguedad sino por exceso de real. El <em className="text-[#F0C842]">tono alto</em> no es un concepto: es una experiencia que se tiene o no se tiene, que el cuerpo hace o no hace, que el maestro percibe o no percibe en el instante en que el bailarín ejecuta.
+                Baudrillard diagnostica el mundo contemporáneo como aquel en que todo puede ser definido, clasificado, reproducido, simulado. La respuesta del Estilo Vallejos —si se la lee como respuesta filosófica implícita— es que hay una zona del cuerpo que se sustrae a la definición no por vaguedad sino por exceso de real. El <em className="text-[#F0C842]">tono alto</em> no es un concepto: es una experiencia que se tiene o no se tiene, que el cuerpo hace o no hace, que el maestro percibe o no percibe en el instante en que el bailarín ejecuta.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
                 Esta resistencia a la definición no es anti-intelectualismo. Es, en rigor, lo opuesto: la afirmación de que hay una forma de conocimiento —el conocimiento del cuerpo en movimiento, bajo la presión de la técnica y la mirada del maestro— que no puede ser sustituida por ninguna de sus representaciones. En la terminología filosófica contemporánea: es conocimiento de segundo orden, saber que no sabe que sabe, encarnado en la carne antes que depositado en el concepto.
@@ -149,7 +149,7 @@ export default function EnsayoPage() {
             </h2>
             <div className="space-y-5">
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
-                Si Baudrillard tiene razón, si estamos después de la orgía de las liberaciones, entonces el Método Vallejos es, en sentido estricto, un gesto anacrónico. Y esa es exactamente su potencia.
+                Si Baudrillard tiene razón, si estamos después de la orgía de las liberaciones, entonces el Estilo Vallejos es, en sentido estricto, un gesto anacrónico. Y esa es exactamente su potencia.
               </p>
               <p className="font-body text-base text-[#F5F0E8]/65 leading-[1.9]">
                 Insistir, en el siglo XXI, en que el cuerpo debe <em>trabajar</em>, en que la técnica no es un obstáculo a la expresión sino su condición de posibilidad, en que la clase —el encuentro físico, presente, irrepetible entre un maestro y sus alumnos— es el único lugar donde algo verdaderamente ocurre: todo esto equivale a afirmar que no estamos del todo después de la orgía. Que hay algo que la simulación no puede disolver.
@@ -181,7 +181,7 @@ export default function EnsayoPage() {
             <ul className="space-y-2">
               {[
                 'Jean Baudrillard, La transparencia del mal (1990)',
-                'Entrevistas recopiladas en el proyecto "Método Vallejos: su legado metodológico" (CCC / UNA, 2025–2026)',
+                'Entrevistas recopiladas en el proyecto "Manuel Vallejos: su legado metodológico" (CCC / UNA, 2025–2026)',
                 'Apuntes personales de Manuel Vallejos',
                 'Testimonios de Cecilia Guterman, Cleria Zangari, Valerio Cesio, Laura Roatta, Noemí Coelho',
                 'Matt Mattox, entrevista en Dance Magazine (1999)',

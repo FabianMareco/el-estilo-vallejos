@@ -178,7 +178,7 @@ export default function ResearchSection() {
             </h3>
             <p className="font-body text-sm text-[#F5F0E8]/45 leading-relaxed">
               Baudrillard, el simulacro y la resistencia de la técnica Vallejos. Un ensayo que debate
-              por qué el Método Vallejos es la respuesta filosófica más contundente al diagnóstico
+              por qué el Estilo Vallejos es la respuesta filosófica más contundente al diagnóstico
               posmoderno.
             </p>
           </div>

@@ -1,6 +1,6 @@
-# Manuel Vallejos — Legado del Modern Jazz Dance
+# El Estilo Vallejos
 
-Sitio web patrimonial del Maestro Manuel Vallejos. Archivo académico multilingüe (ES / EN / PT) del legado metodológico del Modern Jazz Dance.
+Sitio web patrimonial del Maestro Manuel Vallejos. Archivo académico multilingüe (ES / EN / PT) de El Estilo Vallejos y su legado en la danza jazz.
 
 ## Equipo de Investigación
 - Prof. Cecilia Guterman — Dirección / UNA Jazz I–II

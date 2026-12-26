@@ -14,7 +14,7 @@ const SHIRTS = [
   {
     id: 'swirl',
     name: 'Remera "Espiral"',
-    subtitle: 'Metodo Vallejos',
+    subtitle: 'El Estilo Vallejos',
     desc: 'Figura del Maestro con trazos en espiral. Serigrafía artística full sublimación.',
     imgs: { Negro: '/shirt-swirl-black.png', Blanco: '/shirt-swirl-white.png' },
     bg: { Negro: '#0D0B08', Blanco: '#F0EDE6' },
@@ -189,7 +189,7 @@ function FondoContact({ preselected }: { preselected: string }) {
         <div className="absolute inset-0"
           style={{ background: 'linear-gradient(to right, transparent 45%, #141210 100%)' }} />
         <div className="absolute bottom-6 left-6">
-          <p className="font-display text-lg italic text-[#D4A017]">Método Vallejos</p>
+          <p className="font-display text-lg italic text-[#D4A017]">El Estilo Vallejos</p>
           <p className="font-mono text-[8px] tracking-[0.3em] uppercase text-[#F5F0E8]/40">Modern Jazz Dance</p>
         </div>
       </div>
@@ -322,7 +322,7 @@ export default function MerchSection() {
           {[
             { icon: <Heart size={12} />, label: 'Fin solidario', text: 'Todo lo recaudado financia becas de capacitación. Sin carácter lucrativo.' },
             { icon: <ShoppingBag size={12} />, label: 'Merch de culto', text: '3 diseños edición limitada inspirados en la pose icónica del Maestro.' },
-            { icon: <span className="font-display text-xs italic">MV</span>, label: 'Becas Guterman · Zangari', text: 'Las becas dan acceso al Método Vallejos a quien no puede costearlo.' },
+            { icon: <span className="font-display text-xs italic">MV</span>, label: 'Becas Guterman · Zangari', text: 'Las becas dan acceso a la formación en el Estilo Vallejos a quien no puede costearlo.' },
           ].map((m, i) => (
             <div key={i} className="bg-[#141210] px-5 py-4 hover:bg-[#1A1612] transition-colors group">
               <div className="text-[#D4A017]/55 mb-2 group-hover:text-[#D4A017] transition-colors">{m.icon}</div>

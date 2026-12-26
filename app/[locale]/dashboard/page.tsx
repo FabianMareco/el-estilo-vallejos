@@ -34,7 +34,7 @@ type CourseItem = {
 const SHIRTS_DATA = [
   {
     id: 'swirl',
-    name: 'Remera "Espiral" · Metodo Vallejos',
+    name: 'Remera "Espiral" · El Estilo Vallejos',
     desc: 'Figura del Maestro con trazos en espiral. Edición artística.',
     imgs: { Blanco: '/shirt-swirl-white.png', Negro: '/shirt-swirl-black.png' },
   },
@@ -62,7 +62,7 @@ const COURSES: CourseItem[] = [
     mode: 'Presencial',
     duration: '2 días · 8–10 hs',
     level: 'Intermedio / Avanzado',
-    desc: 'Inmersión en la metodología Vallejos. Técnica completa, estructura de clase Jazz I y II, dinámica de tono alto.',
+    desc: 'Inmersión en el Estilo Vallejos. Técnica completa, estructura de clase Jazz I y II, dinámica de tono alto.',
     modules: ['Barra jazz completa', 'Centro y combinaciones', 'Workshop pedagógico', 'Certificado UNA'],
   },
   {
@@ -72,7 +72,7 @@ const COURSES: CourseItem[] = [
     mode: 'Presencial',
     duration: '3 días · 12–15 hs',
     level: 'Profesores de danza',
-    desc: 'Para maestros que quieren incorporar el Método Vallejos. Progresión Jazz I y II, corrección, pedagogía del tono.',
+    desc: 'Para maestros que quieren incorporar el Estilo Vallejos. Progresión Jazz I y II, corrección, pedagogía del tono.',
     modules: ['Análisis pedagógico', 'Estrategias de corrección', 'Progresión metodológica', 'Certificado docente', 'Seguimiento post-seminario'],
   },
   {
@@ -87,12 +87,12 @@ const COURSES: CourseItem[] = [
   },
   {
     id: 'online-intro',
-    title: 'Introducción al Método Vallejos',
+    title: 'Introducción al Estilo Vallejos',
     type: 'online',
     duration: '4 semanas · self-paced',
     level: 'Principiante / Intermedio',
-    desc: 'Primer acercamiento al Método Vallejos desde cualquier parte del mundo. Videos de clase, material de lectura y foros de práctica.',
-    modules: ['Módulo 1: Historia y linaje del Modern Jazz', 'Módulo 2: Los 8 principios del Método', 'Módulo 3: Clase técnica Jazz I (video)', 'Módulo 4: Pedagogía y transmisión'],
+    desc: 'Primer acercamiento al Estilo Vallejos desde cualquier parte del mundo. Videos de clase, material de lectura y foros de práctica.',
+    modules: ['Módulo 1: Historia y linaje del Modern Jazz', 'Módulo 2: Los 8 principios técnicos del Estilo Vallejos', 'Módulo 3: Clase técnica Jazz I (video)', 'Módulo 4: Pedagogía y transmisión'],
   },
   {
     id: 'online-tecnica',
@@ -427,7 +427,7 @@ function ContactWithPhoto({ preselected }: { preselected: string }) {
         }} />
         {/* Text on photo */}
         <div className="absolute bottom-6 left-6">
-          <p className="font-display text-xl italic text-[#D4A017] leading-tight">Método Vallejos</p>
+          <p className="font-display text-xl italic text-[#D4A017] leading-tight">El Estilo Vallejos</p>
           <p className="font-mono text-[9px] tracking-widest uppercase text-[#F5F0E8]/50">Modern Jazz Dance</p>
         </div>
       </div>
@@ -518,7 +518,7 @@ export default function DashboardPage() {
             <span className="text-[#F5F0E8]/10">·</span>
             <div>
               <span className="font-display text-base text-[#F5F0E8]/70">
-                Método <span className="text-[#D4A017]">Vallejos</span>
+                El Estilo <span className="text-[#D4A017]">Vallejos</span>
               </span>
               <span className="font-mono text-[8px] tracking-widest uppercase text-[#F5F0E8]/25 block leading-none">
                 Dashboard
@@ -627,7 +627,7 @@ export default function DashboardPage() {
                 Formación online
               </p>
               <h2 className="font-display text-4xl font-light text-[#F5F0E8]/90 mb-1">
-                El Método Vallejos, en cualquier parte del mundo.
+                El Estilo Vallejos, en cualquier parte del mundo.
               </h2>
               <p className="font-body text-sm text-[#F5F0E8]/40 max-w-lg">
                 Videos de clase, tutorías en vivo y material de investigación inédito.

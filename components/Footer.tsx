@@ -17,10 +17,10 @@ export default function Footer() {
               <span className="font-display text-2xl text-[#D4A017]">Vallejos</span>
             </div>
             <p className="font-mono text-[9px] tracking-[0.3em] uppercase text-[#F5F0E8]/30 mb-4">
-              Método · Modern Jazz Dance · Argentina
+              El Estilo Vallejos · Modern Jazz Dance · Argentina
             </p>
             <p className="font-body text-xs text-[#F5F0E8]/30 leading-relaxed max-w-xs">
-              Proyecto de preservación del legado metodológico del Modern Jazz Dance.
+              Proyecto de preservación del Estilo Vallejos y su legado en la danza jazz.
               Investigaciones en Residencia — Centro Cultural de la Cooperación / UNA.
             </p>
           </div>

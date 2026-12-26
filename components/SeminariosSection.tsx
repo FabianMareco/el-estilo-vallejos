@@ -46,7 +46,7 @@ const MODALITIES = [
     participants: '15–30 personas',
     level: 'Intermedio / Avanzado',
     description:
-      'Inmersión profunda en la metodología Vallejos. Se trabajan las 8 características técnicas, estructura completa de clase Jazz I y II, uso pedagógico de la música y la dinámica de tono alto.',
+      'Inmersión profunda en el Estilo Vallejos. Se trabajan las 8 características técnicas, estructura completa de clase Jazz I y II, uso pedagógico de la música y la dinámica de tono alto.',
     includes: [
       'Clase técnica completa: barra + centro + combinaciones',
       'Workshop sobre los lineamientos del Modern Jazz Dance',
@@ -79,7 +79,7 @@ const MODALITIES = [
     participants: '10–20 personas',
     level: 'Profesores de danza',
     description:
-      'Programa específico para maestros de danza que quieren incorporar la metodología Vallejos en sus clases. Se trabaja la progresión Jazz I y II, la música como herramienta pedagógica y la transmisión del "tono" característico.',
+      'Programa específico para maestros de danza que quieren incorporar el Estilo Vallejos en sus clases. Se trabaja la progresión Jazz I y II, la música como herramienta pedagógica y la transmisión del "tono" característico.',
     includes: [
       'Clase técnica completa Jazz I y II',
       'Análisis pedagógico de cada secuencia',

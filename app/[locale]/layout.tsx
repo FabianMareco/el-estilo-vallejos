@@ -26,10 +26,11 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Manuel Vallejos — Legado del Modern Jazz Dance',
+  title: 'El Estilo Vallejos — Archivo de Manuel Vallejos y la danza jazz argentina',
   description:
-    'Archivo patrimonial del Maestro Manuel Vallejos. Su legado metodológico del Modern Jazz Dance. Universidad Nacional de las Artes, Argentina.',
+    'Archivo del Estilo Vallejos: el legado del Maestro Manuel Vallejos en la danza jazz argentina. Universidad Nacional de las Artes, Argentina.',
   keywords: [
+    'El Estilo Vallejos',
     'Manuel Vallejos',
     'Modern Jazz Dance',
     'Danza Jazz Argentina',
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
     'Noemí Coelho',
   ],
   openGraph: {
-    title: 'Manuel Vallejos — Legado del Modern Jazz Dance',
+    title: 'El Estilo Vallejos — Archivo de Manuel Vallejos y la danza jazz argentina',
     description:
       'Un archivo vivo del patrimonio de la danza jazz argentina. Investigaciones en Residencia — CCC.',
     type: 'website',

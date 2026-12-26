@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Dashboard Método Vallejos</title>
+<title>El Estilo Vallejos</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&family=Karla:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -168,15 +168,15 @@ const IMGS = {
 let cart=[],activeTab='merch',cartOpen=false,selShirt=0,selColor='Negro',selSize='',openMods={},formSent=false;
 
 const SHIRTS=[
-  {id:'swirl',name:'Remera "Espiral" · Metodo Vallejos',desc:'Figura del Maestro con trazos en espiral.',imgs:{Negro:IMGS.swirl_black,Blanco:IMGS.swirl_white}},
+  {id:'swirl',name:'Remera "Espiral" · El Estilo Vallejos',desc:'Figura del Maestro con trazos en espiral.',imgs:{Negro:IMGS.swirl_black,Blanco:IMGS.swirl_white}},
   {id:'minimal',name:'Remera "Silueta" · Modern Jazz Dance',desc:'Silueta limpia en pose icónica. Tipografía elegante.',imgs:{Negro:IMGS.minimal_black,Blanco:IMGS.minimal_white}},
   {id:'brush',name:'Remera "Pincelada" · Manuel Vallejos',desc:'Silueta sobre trazos de pincel. Estética gráfica brutal.',imgs:{Negro:IMGS.brush_black,Blanco:IMGS.brush_white}},
 ];
 const COURSES=[
-  {id:'intensivo',title:'Seminario Intensivo',type:'presencial',duration:'2 días · 8–10 hs',level:'Intermedio / Avanzado',desc:'Inmersión en la metodología Vallejos. Técnica completa Jazz I y II, dinámica de tono alto.',modules:['Barra jazz completa','Centro y combinaciones','Workshop pedagógico','Certificado UNA']},
-  {id:'docentes',title:'Formación Docente',type:'presencial',duration:'3 días · 12–15 hs',level:'Profesores',desc:'Para maestros que quieren incorporar el Método Vallejos. Progresión Jazz I y II, corrección y pedagogía.',modules:['Análisis pedagógico','Estrategias de corrección','Progresión metodológica','Certificado docente','Seguimiento post-seminario']},
+  {id:'intensivo',title:'Seminario Intensivo',type:'presencial',duration:'2 días · 8–10 hs',level:'Intermedio / Avanzado',desc:'Inmersión en el Estilo Vallejos. Técnica completa Jazz I y II, dinámica de tono alto.',modules:['Barra jazz completa','Centro y combinaciones','Workshop pedagógico','Certificado UNA']},
+  {id:'docentes',title:'Formación Docente',type:'presencial',duration:'3 días · 12–15 hs',level:'Profesores',desc:'Para maestros que quieren incorporar el Estilo Vallejos. Progresión Jazz I y II, corrección y pedagogía.',modules:['Análisis pedagógico','Estrategias de corrección','Progresión metodológica','Certificado docente','Seguimiento post-seminario']},
   {id:'workshop',title:'Workshop · Un día',type:'presencial',duration:'1 día · 4–5 hs',level:'Intermedio',desc:'Secuencias técnicas características: battement, plie, rond de jambe, grand battement y combinaciones.',modules:['Secuencias originales Vallejos','Introducción pedagógica','Material digital']},
-  {id:'intro',title:'Introducción al Método',type:'online',duration:'4 semanas · self-paced',level:'Principiante / Intermedio',desc:'Primer acercamiento al Método Vallejos desde cualquier parte del mundo.',modules:['Historia y linaje del Modern Jazz','Los 8 principios del Método','Clase técnica Jazz I (video)','Pedagogía y transmisión']},
+  {id:'intro',title:'Introducción al Estilo Vallejos',type:'online',duration:'4 semanas · self-paced',level:'Principiante / Intermedio',desc:'Primer acercamiento al Estilo Vallejos desde cualquier parte del mundo.',modules:['Historia y linaje del Modern Jazz','Los 8 principios técnicos del Estilo Vallejos','Clase técnica Jazz I (video)','Pedagogía y transmisión']},
   {id:'nivel1',title:'Técnica Vallejos Nivel I',type:'online',duration:'8 semanas · con tutorías',level:'Intermedio',desc:'Programa completo de Jazz I con videos de Cecilia Guterman, tutorías en vivo y materiales inéditos.',modules:['Barra jazz completa (video)','Centro y combinaciones','Tutoría grupal semanal Zoom','Foro de práctica','Material investigación CCC','Certificado de cursada']},
   {id:'docentes-online',title:'Formación Online Docentes',type:'online',duration:'12 semanas · con tutorías',level:'Profesores',desc:'El programa presencial en formato online. Jazz I y II, pedagogía del tono alto, corrección con videos.',modules:['Jazz I y II en video','Análisis pedagógico grabado','3 tutorías individuales Zoom','Revisión de videos','Acceso al archivo CCC / UNA','Certificado de formación docente']},
 ];
@@ -263,7 +263,7 @@ function bMerch(){
   return `<div class="mstrip">
     <div class="mitem"><div class="micon">❤</div><div class="mlabel">Fin solidario</div><div class="mtext">Todo lo recaudado financia becas de capacitación. Sin carácter lucrativo.</div></div>
     <div class="mitem"><div class="micon">👕</div><div class="mlabel">Merch de culto</div><div class="mtext">3 diseños edición limitada inspirados en la pose icónica del Maestro.</div></div>
-    <div class="mitem"><div class="micon" style="font-family:'Cormorant Garamond',serif;font-style:italic">MV</div><div class="mlabel">Becas Guterman / Zangari</div><div class="mtext">Las becas dan acceso al Método Vallejos a quien no puede costearlo.</div></div>
+    <div class="mitem"><div class="micon" style="font-family:'Cormorant Garamond',serif;font-style:italic">MV</div><div class="mlabel">Becas Guterman / Zangari</div><div class="mtext">Las becas dan acceso a la formación en el Estilo Vallejos a quien no puede costearlo.</div></div>
   </div>
   <div class="sgrid">
     <div class="slist">${sl}</div>
@@ -301,7 +301,7 @@ function bOnline(){
 function bFondo(){
   if(formSent)return `<div class="cwrap"><div class="success"><div class="sico">✓</div><div class="stit">¡Gracias!</div><p class="smsg">Tu consulta fue enviada al Fondo Legado Vallejos. Te contactamos a la brevedad.</p><button class="rstbtn" data-a="rf">Nueva consulta →</button></div></div>`;
   return `<div class="cwrap">
-    <div class="cphoto"><img src="${IMGS.manuel}" alt="Manuel Vallejos"/><div class="covlay"></div><div class="cplabel"><p>Método Vallejos</p><p>Modern Jazz Dance</p></div></div>
+    <div class="cphoto"><img src="${IMGS.manuel}" alt="Manuel Vallejos"/><div class="covlay"></div><div class="cplabel"><p>El Estilo Vallejos</p><p>Modern Jazz Dance</p></div></div>
     <div class="cformpanel">
       <div class="feye">Fondo Solidario de Becas</div>
       <div class="ftitle d">Vestí el legado.<br><em>Impulsá a un bailarín.</em></div>
@@ -332,7 +332,7 @@ function bFondo(){
 const HEADS={
   merch:{eye:'Remeras · Edición limitada',title:'Tres diseños. Un solo legado.',sub:'Elegí diseño, color y talle. Al sumar al fondo, tu consulta se envía al equipo.'},
   seminarios:{eye:'Seminarios presenciales',title:'La técnica viaja.',sub:'A cargo de Cecilia Guterman, Malena Palet y Fabián Mareco. Argentina y exterior.'},
-  online:{eye:'Formación online',title:'El Método, en cualquier parte del mundo.',sub:'Videos de clase, tutorías en vivo y material de investigación inédito.'},
+  online:{eye:'Formación online',title:'El Estilo Vallejos, en cualquier parte del mundo.',sub:'Videos de clase, tutorías en vivo y material de investigación inédito.'},
   fondo:{eye:'Fondo Legado Vallejos · Contacto',title:'Cada remera es una beca.',sub:'Sin fines de lucro. Todo financia la formación de bailarines con Guterman y Zangari.'},
 };
 const TABS=[{k:'merch',l:'Remeras'},{k:'seminarios',l:'Seminarios'},{k:'online',l:'Online'},{k:'fondo',l:'Fondo & Contacto'}];
@@ -342,7 +342,7 @@ function buildUI(){
   const h=HEADS[activeTab],tot=cartTotal();
   return `<div class="topbar">
     <div class="tinner">
-      <div class="logo-wrap"><div class="logo-main">Manuel <span>Vallejos</span></div><div class="logo-sub">Método · Modern Jazz Dance · Dashboard</div></div>
+      <div class="logo-wrap"><div class="logo-main">Manuel <span>Vallejos</span></div><div class="logo-sub">El Estilo Vallejos · Modern Jazz Dance · Dashboard</div></div>
       <button class="cart-btn ${cartOpen?'active':''}" data-a="tc">🛍 Fondo${tot>0?` <span class="cart-badge">${tot}</span>`:''}</button>
     </div>
     <div class="tabs">${TABS.map(t=>`<button class="tab-btn ${activeTab===t.k?'active':''}" data-tab="${t.k}">${t.l}</button>`).join('')}</div>
