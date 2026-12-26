@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "biography": "Biografía",
+    "technique": "Técnica",
+    "interviews": "Testimonios",
+    "research": "Investigación",
+    "gallery": "Galería",
+    "legacy": "Legado"
+  },
+  "hero": {
+    "eyebrow": "Patrimonio de la Danza Jazz Argentina",
+    "title": "Manuel Vallejos",
+    "subtitle": "Su Legado Metodológico del Modern Jazz Dance",
+    "description": "Maestro, bailarín, pedagogo. Una llama que sigue ardiendo en cada paso de quienes tuvieron el privilegio de aprender con él.",
+    "cta_primary": "Explorar el legado",
+    "cta_secondary": "Ver testimonios",
+    "years": "Más de 40 años de trayectoria",
+    "students": "Generaciones de bailarines",
+    "university": "Universidad Nacional de las Artes"
+  },
+  "biography": {
+    "title": "Biografía",
+    "subtitle": "De las tierras chaqueñas al escenario del mundo",
+    "origin_title": "Orígenes",
+    "origin_text": "Manuel Vallejos nació en el Chaco, Argentina. Desde joven mostró una capacidad extraordinaria para la danza, lo que llevó a su maestra a gestionar contactos para que pudiera perfeccionarse en Resistencia y luego en Buenos Aires.",
+    "formation_title": "Formación",
+    "formation_text": "Su formación se inició con la maestra Noemí Coelho — pionera del Modern Jazz en Argentina — quien aprendió su técnica de Paul Steffens, discípulo directo de Matt Mattox. Manuel integró el Modern Jazz Ballet de Coelho, consolidando un estilo puro y exigente.",
+    "international_title": "Trayectoria Internacional",
+    "international_text": "Su recorrido lo llevó a Nueva York (EE.UU.), París (Francia), Bento Gonçalves y Joinville (Brasil), donde amplió y profundizó su formación artística, nutriendo un estilo que sería único en su clase.",
+    "una_title": "La Universidad Nacional de las Artes",
+    "una_text": "Desde 2001 hasta su fallecimiento en 2021, Manuel fue docente fundacional de la Cátedra Técnica de Jazz Niveles I, II, III y IV en el Departamento de Artes del Movimiento de la UNA. Su metodología vive hoy en las cátedras Guterman y Zangari.",
+    "timeline_title": "Línea de tiempo"
+  },
+  "technique": {
+    "title": "La Técnica",
+    "subtitle": "Un método que nace del rigor y vive en el cuerpo",
+    "intro": "La técnica de Manuel Vallejos es el método de ejercicios que prepara al cuerpo en perfecta colocación para el desarrollo del bailarín, evitando dañarlo.",
+    "characteristics_title": "Características del Jazz de Manuel",
+    "class_title": "La Clase",
+    "class_intro": "La clase de Manuel seguía un orden tradicional pero trabajado con el concepto de 'danzar': cambios de dinámica, fluidez de entradas y salidas del suelo, técnica al servicio de la expresión.",
+    "masters_title": "Linaje Técnico",
+    "masters_intro": "Manuel fue un crisol y eslabón entre los grandes precursores del jazz internacional.",
+    "characteristics": [
+      {
+        "id": "tono",
+        "title": "Tono Alto",
+        "description": "Exigencia de un nivel de energía sostenido y potente en cada movimiento. 'Poner el cuerpo' era una de sus máximas."
+      },
+      {
+        "id": "transiciones",
+        "title": "Transiciones Coreográficas",
+        "description": "Puentes fluidos entre pasos puramente técnicos. El movimiento nunca se detenía: siempre había un recorrido preciso hacia el siguiente."
+      },
+      {
+        "id": "dinamica",
+        "title": "Energía y Dinámica",
+        "description": "Movimiento cortado y brusco que también podía ser fluido y suave. La dualidad de la fuerza y la gracia en perfecta tensión."
+      },
+      {
+        "id": "musica",
+        "title": "Uso Pedagógico de la Música",
+        "description": "La música al servicio de los pasos. Inspirador expresivo y soporte para la búsqueda del movimiento específico."
+      },
+      {
+        "id": "suelo",
+        "title": "Trabajo con el Suelo",
+        "description": "Uso sistemático de entradas y salidas del suelo. Empuje del suelo como motor del movimiento, raíz terrenal del jazz."
+      },
+      {
+        "id": "expresion",
+        "title": "Expresión y Musicalidad",
+        "description": "Técnica al servicio de la expresión. Cada secuencia era una invitación a danzar, no solo a ejecutar pasos."
+      },
+      {
+        "id": "recorridos",
+        "title": "Recorridos Precisos",
+        "description": "Precisión milimétrica en los desplazamientos en el espacio. La limpieza técnica como compromiso artístico ineludible."
+      },
+      {
+        "id": "amplitud",
+        "title": "Amplitud y Potencia",
+        "description": "Traslados de peso, amplitud de movimiento, potencia muscular. El cuerpo trabajando en su máxima capacidad expresiva."
+      }
+    ]
+  },
+  "interviews": {
+    "title": "Testimonios",
+    "subtitle": "Las voces de quienes compartieron su arte",
+    "intro": "Más de 47 entrevistas a alumnos, colegas, maestros y familiares. Un mosaico de memorias que reconstruye al Maestro desde el amor y la admiración.",
+    "voices": [
+      {
+        "name": "Cecilia Guterman",
+        "role": "Discípula / Docente UNA Jazz I y II",
+        "quote": "En 1996 me explotó la cabeza al ver su clase y dije: quiero estar realizando esa clase. Nunca más me fui."
+      },
+      {
+        "name": "Cleria Zangari",
+        "role": "Discípula / Docente UNA Jazz III y IV",
+        "quote": "Su personalidad avasallante, su exigencia, su claridad, su vuelo, su interés en que la persona incorporara el conocimiento y lo llevara a un campo expresivo hicieron de él un Maestro formador."
+      },
+      {
+        "name": "Noemí Coelho",
+        "role": "Maestra / Pionera del Modern Jazz en Argentina",
+        "quote": "Su disciplina y vocación hicieron que le diera clases y charlas particulares porque vi en él un futuro como maestro. Integró nuestro Modern Jazz Ballet de amplia repercusión."
+      },
+      {
+        "name": "Valerio Cesio",
+        "role": "Profesor Universitario / Curador de Arte",
+        "quote": "Como crítico y curador solo trato de 'Maestro' a cuatro personas de toda la danza argentina. Él es uno de ellos."
+      },
+      {
+        "name": "Laura Roatta",
+        "role": "Compañera del Modern Jazz Ballet",
+        "quote": "Manuel me transmitía seguridad. Estaba muy bien plantado escénicamente y eso me daba tranquilidad. Tengo recuerdos maravillosos de tantos años compartiendo escenarios."
+      },
+      {
+        "name": "Mirtha Lima",
+        "role": "Discípula / Docente en Formosa",
+        "quote": "Sus clases me transportaban a otra realidad. En ellas no solo aprendía a bailar, sino aprendía a vivir una profesión que sería parte de toda mi existencia."
+      }
+    ]
+  },
+  "research": {
+    "title": "Investigación",
+    "subtitle": "Un archivo vivo del patrimonio del jazz argentino",
+    "intro": "Investigaciones en Residencia del Centro Cultural de la Cooperación (2025-2026). Equipo: Prof. Cecilia Guterman, Fabián Mareco, Malena Palet.",
+    "question_title": "Pregunta de Investigación",
+    "question": "¿Cuáles son las características específicas de la técnica y clase de Jazz de Manuel Vallejos?",
+    "objectives_title": "Objetivos",
+    "documents_title": "Documentos de Investigación",
+    "objectives": [
+      "Aportar conceptos desarrollados por Manuel Vallejos que subyacen en la técnica de Danza Jazz",
+      "Registrar y conservar de manera escrita y audiovisual el material pedagógico de Técnica de Jazz I y II",
+      "Recopilar, digitalizar y registrar todo el material posible dentro de sus discípulos, alumnos, amigos y familiares",
+      "Entrevistar y dejar registro de personas claves en su formación, recorrido, vida y obra"
+    ]
+  },
+  "legacy": {
+    "title": "El Legado",
+    "subtitle": "Una llama que sigue ardiendo",
+    "intro": "Manuel vive cada vez que se baila con sus formas. Su técnica exigente nace y muere cada cuatrimestre en la UNA con las cátedras que llevan su impronta.",
+    "una_text": "Cátedra Guterman (Jazz I y II) y Cátedra Zangari (Jazz III y IV) en el Departamento de Artes del Movimiento de la Universidad Nacional de las Artes.",
+    "quote": "La técnica es el método de ejercicios que prepara al cuerpo en perfecta colocación para el desarrollo del bailarín, evitando dañarlo.",
+    "quote_attribution": "— Manuel Vallejos, de sus cuadernos personales"
+  },
+  "gallery": {
+    "title": "Galería",
+    "subtitle": "Imágenes de una vida dedicada a la danza"
+  },
+  "footer": {
+    "description": "Proyecto de preservación del legado metodológico del Modern Jazz Dance. Investigaciones en Residencia — Centro Cultural de la Cooperación.",
+    "team": "Equipo de Investigación",
+    "rights": "Todos los derechos reservados.",
+    "patrimony": "Patrimonio Cultural de la Danza Jazz Argentina"
+  }
+}

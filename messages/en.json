@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Home",
+    "biography": "Biography",
+    "technique": "Technique",
+    "interviews": "Testimonials",
+    "research": "Research",
+    "gallery": "Gallery",
+    "legacy": "Legacy"
+  },
+  "hero": {
+    "eyebrow": "Heritage of Argentine Jazz Dance",
+    "title": "Manuel Vallejos",
+    "subtitle": "His Methodological Legacy of Modern Jazz Dance",
+    "description": "Master, dancer, pedagogue. A flame that keeps burning in every step of those privileged enough to learn from him.",
+    "cta_primary": "Explore the legacy",
+    "cta_secondary": "View testimonials",
+    "years": "Over 40 years of trajectory",
+    "students": "Generations of dancers",
+    "university": "National University of the Arts"
+  },
+  "biography": {
+    "title": "Biography",
+    "subtitle": "From the Chaco lands to the world stage",
+    "origin_title": "Origins",
+    "origin_text": "Manuel Vallejos was born in Chaco, Argentina. From a young age he showed extraordinary ability for dance, which led his teacher to arrange contacts so he could advance his studies in Resistencia and later in Buenos Aires.",
+    "formation_title": "Training",
+    "formation_text": "His training began with teacher Noemí Coelho — pioneer of Modern Jazz in Argentina — who learned her technique from Paul Steffens, a direct disciple of Matt Mattox. Manuel joined Coelho's Modern Jazz Ballet, consolidating a pure and demanding style.",
+    "international_title": "International Career",
+    "international_text": "His journey took him to New York (USA), Paris (France), Bento Gonçalves and Joinville (Brazil), where he deepened his artistic formation, nurturing a style that would be unique in its class.",
+    "una_title": "The National University of the Arts",
+    "una_text": "From 2001 until his passing in 2021, Manuel was the founding teacher of the Jazz Technique Chair Levels I, II, III and IV at the UNA's Department of Movement Arts. His methodology lives on today in the Guterman and Zangari chairs.",
+    "timeline_title": "Timeline"
+  },
+  "technique": {
+    "title": "The Technique",
+    "subtitle": "A method born from rigor and lived in the body",
+    "intro": "Manuel Vallejos's technique is the method of exercises that prepares the body in perfect alignment for the dancer's development, avoiding injury.",
+    "characteristics_title": "Characteristics of Manuel's Jazz",
+    "class_title": "The Class",
+    "class_intro": "Manuel's class followed a traditional order but worked with the concept of 'dancing': changes in dynamics, fluid entries and exits from the floor, technique in service of expression.",
+    "masters_title": "Technical Lineage",
+    "masters_intro": "Manuel was a crucible and link between the great precursors of international jazz.",
+    "characteristics": [
+      {
+        "id": "tono",
+        "title": "High Tone",
+        "description": "Demand for a sustained, powerful energy level in every movement. 'Put your body into it' was one of his maxims."
+      },
+      {
+        "id": "transiciones",
+        "title": "Choreographic Transitions",
+        "description": "Fluid bridges between purely technical steps. Movement never stopped: there was always a precise path to the next."
+      },
+      {
+        "id": "dinamica",
+        "title": "Energy and Dynamics",
+        "description": "Cut and abrupt movement that could also be fluid and soft. The duality of strength and grace in perfect tension."
+      },
+      {
+        "id": "musica",
+        "title": "Pedagogical Use of Music",
+        "description": "Music in service of the steps. An expressive inspiration and support for the search of specific movement."
+      },
+      {
+        "id": "suelo",
+        "title": "Floor Work",
+        "description": "Systematic use of entries and exits from the floor. Floor push as the engine of movement, earthly root of jazz."
+      },
+      {
+        "id": "expresion",
+        "title": "Expression and Musicality",
+        "description": "Technique in service of expression. Each sequence was an invitation to dance, not just to execute steps."
+      },
+      {
+        "id": "recorridos",
+        "title": "Precise Pathways",
+        "description": "Millimetric precision in spatial displacements. Technical cleanliness as an inescapable artistic commitment."
+      },
+      {
+        "id": "amplitud",
+        "title": "Amplitude and Power",
+        "description": "Weight transfers, movement amplitude, muscular power. The body working at its maximum expressive capacity."
+      }
+    ]
+  },
+  "interviews": {
+    "title": "Testimonials",
+    "subtitle": "The voices of those who shared his art",
+    "intro": "Over 47 interviews with students, colleagues, teachers and family. A mosaic of memories that reconstructs the Master through love and admiration.",
+    "voices": [
+      {
+        "name": "Cecilia Guterman",
+        "role": "Disciple / UNA Jazz I and II Teacher",
+        "quote": "In 1996 my mind exploded watching his class and I said: I want to be doing that class. I never left."
+      },
+      {
+        "name": "Cleria Zangari",
+        "role": "Disciple / UNA Jazz III and IV Teacher",
+        "quote": "His overwhelming personality, his rigor, his clarity, his flight, his interest in having the person incorporate knowledge and take it to an expressive field made him a Master trainer."
+      },
+      {
+        "name": "Noemí Coelho",
+        "role": "Teacher / Pioneer of Modern Jazz in Argentina",
+        "quote": "His discipline and vocation made me give him private classes and talks because I saw in him a future as a teacher. He joined our Modern Jazz Ballet of wide repercussion."
+      },
+      {
+        "name": "Valerio Cesio",
+        "role": "University Professor / Art Curator",
+        "quote": "As a critic and curator I only address four people from all of Argentine dance as 'Master'. He is one of them."
+      },
+      {
+        "name": "Laura Roatta",
+        "role": "Modern Jazz Ballet Colleague",
+        "quote": "Manuel gave me security. He was very well grounded on stage and that gave me calm. I have wonderful memories of so many years sharing stages."
+      },
+      {
+        "name": "Mirtha Lima",
+        "role": "Disciple / Teacher in Formosa",
+        "quote": "His classes transported me to another reality. In them I not only learned to dance, but learned to live a profession that would be part of my entire existence."
+      }
+    ]
+  },
+  "research": {
+    "title": "Research",
+    "subtitle": "A living archive of Argentine jazz heritage",
+    "intro": "Residency Research at the Centro Cultural de la Cooperación (2025–2026). Team: Prof. Cecilia Guterman, Fabián Mareco, Malena Palet.",
+    "question_title": "Research Question",
+    "question": "What are the specific characteristics of Manuel Vallejos's Jazz technique and class?",
+    "objectives_title": "Objectives",
+    "documents_title": "Research Documents",
+    "objectives": [
+      "Contribute concepts developed by Manuel Vallejos underlying Jazz Dance technique",
+      "Record and preserve in written and audiovisual form the pedagogical material of Jazz Technique I and II",
+      "Collect, digitize and audiovisually record all possible material among his disciples, students, friends and family",
+      "Interview and register key people in his training, career, life and work"
+    ]
+  },
+  "legacy": {
+    "title": "The Legacy",
+    "subtitle": "A flame that keeps burning",
+    "intro": "Manuel lives every time one dances with his forms. His demanding technique is born and dies each semester at the UNA with the chairs that bear his imprint.",
+    "una_text": "Guterman Chair (Jazz I and II) and Zangari Chair (Jazz III and IV) at the Department of Movement Arts of the National University of the Arts.",
+    "quote": "Technique is the method of exercises that prepares the body in perfect alignment for the dancer's development, avoiding injury.",
+    "quote_attribution": "— Manuel Vallejos, from his personal notebooks"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Images of a life dedicated to dance"
+  },
+  "footer": {
+    "description": "Project for preserving the methodological legacy of Modern Jazz Dance. Residency Research — Centro Cultural de la Cooperación.",
+    "team": "Research Team",
+    "rights": "All rights reserved.",
+    "patrimony": "Cultural Heritage of Argentine Jazz Dance"
+  }
+}
