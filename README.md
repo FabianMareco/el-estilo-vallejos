@@ -57,23 +57,28 @@ npm start
 ```
 app/
   [locale]/
-    page.tsx          — Página principal
-    layout.tsx        — Layout con fuentes y i18n
-    globals.css       — Sistema de diseño
+    page.tsx          — Portada
+    maestro/          — Datos con sus fuentes, biografía y linaje
+    lenguaje/         — Características del estilo y la clase
+    archivo/          — Catálogo y ficha de cada pieza
+    transmision/      — Testimonios, cátedras, workshop y seminarios
+    investigacion/    — Pregunta, objetivos y documentos
+    ensayo/           — Ensayo filosófico
+    fondo/            — Remeras y contacto del Fondo
+    dashboard/        — Panel anterior, sin enlaces desde el sitio
+    layout.tsx        — Fuentes, idiomas y títulos
+    globals.css       — Base común
+    estilo.css        — Diseño del sitio (ver DESIGN.md)
 
-components/
-  Navigation.tsx      — Navegación con cambio de idioma
-  HeroSection.tsx     — Portada principal
-  BiographySection.tsx — Biografía y línea de tiempo
-  TechniqueSection.tsx — Características de la técnica
-  InterviewsSection.tsx — Testimonios y entrevistas
-  ResearchSection.tsx  — Investigación académica
-  GallerySection.tsx   — Galería fotográfica (desde Drive)
-  LegacySection.tsx    — Sección de cierre / legado
-  Footer.tsx           — Pie de página
+components/sitio/     — Cabecera, pie, catálogo, datos y formularios
+
+navegacion.ts         — Enlaces que respetan el idioma
 
 lib/
+  archivo.ts          — Piezas del archivo y sus fichas
   drive.ts            — IDs de archivos de Google Drive
+  seminarios.ts       — Contenido de los seminarios
+  remeras.ts          — Modelos y talles
 
 messages/
   es.json             — Español
@@ -94,14 +99,7 @@ El sitio es multilingüe con soporte para:
 
 ## Secciones del Sitio
 
-1. **Hero** — Presentación del Maestro con estadísticas
-2. **Biografía** — Orígenes, formación, carrera internacional, linaje técnico, línea de tiempo
-3. **Técnica** — 8 características del jazz de Manuel, estructura de clase, citas de sus cuadernos
-4. **Testimonios** — Galería interactiva de 6 voces destacadas + acceso a 47+ entrevistas
-5. **Investigación** — Documentos del CCC, pregunta madre, objetivos, archivos en Drive
-6. **Galería** — Fotografías con lightbox, conectadas directamente a Google Drive
-7. **Legado** — Cierre poético con cita de sus cuadernos personales
-8. **Footer** — Equipo investigador, links al Drive
+La estructura está arriba. `/galeria` lleva ahora a `/archivo`. Las reglas de contenido están en `SOURCES.md`.
 
 ---
 

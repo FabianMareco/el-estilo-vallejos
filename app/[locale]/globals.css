@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --ebony: #1A1612;
+  --ebony: #070504;
   --smoke: #F5F0E8;
   --brass: #B8860B;
   --gold: #D4A017;
@@ -29,86 +29,14 @@ html {
 body {
   background-color: var(--ebony);
   color: var(--smoke);
-  font-family: var(--font-karla), sans-serif;
-  overflow-x: hidden;
-}
-
-/* Grain overlay */
-body::before {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 9999;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-  opacity: 0.35;
-}
-
-/* Typography */
-.font-display {
-  font-family: var(--font-cormorant), serif;
-}
-
-.font-body {
-  font-family: var(--font-karla), sans-serif;
-}
-
-.font-mono {
-  font-family: var(--font-space-mono), monospace;
-}
-
-/* Gold text gradient */
-.text-gold-gradient {
-  background: linear-gradient(135deg, #D4A017 0%, #F0C842 50%, #B8860B 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* Section divider */
-.divider-gold {
-  width: 60px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, #D4A017, transparent);
-}
-
-/* Scrollbar */
-::-webkit-scrollbar {
-  width: 4px;
-}
-::-webkit-scrollbar-track {
-  background: var(--ebony);
-}
-::-webkit-scrollbar-thumb {
-  background: var(--brass);
-  border-radius: 2px;
+  font-family: var(--font-manuale), Georgia, serif;
+  overflow-x: clip;
 }
 
 /* Selection */
 ::selection {
   background: var(--gold);
   color: var(--ebony);
-}
-
-/* Section fade-in utility */
-.section-reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
-}
-.section-reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Horizontal rule */
-.hr-gold {
-  border: none;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(212, 160, 23, 0.4), transparent);
 }
 
 /* Foco visible al navegar con teclado (gana a outline-none) */

@@ -1,32 +1,20 @@
 import type { Metadata, Viewport } from 'next';
-import { Cormorant_Garamond, Karla, Space_Mono } from 'next/font/google';
+import { Archivo, Manuale } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { routing } from '@/i18n';
 import './globals.css';
+import './estilo.css';
 
-const cormorant = Cormorant_Garamond({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-  variable: '--font-cormorant',
-});
-
-const karla = Karla({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-karla',
-});
-
-const spaceMono = Space_Mono({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  variable: '--font-space-mono',
-});
+const archivo = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--font-archivo' });
+const manuale = Manuale({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--font-manuale' });
 
 export const metadata: Metadata = {
-  title: 'El Estilo Vallejos — Archivo de Manuel Vallejos y la danza jazz argentina',
+  title: {
+    default: 'El Estilo Vallejos — Archivo de Manuel Vallejos y la danza jazz argentina',
+    template: '%s | El Estilo Vallejos',
+  },
   description:
     'Archivo del Estilo Vallejos: el legado del Maestro Manuel Vallejos en la danza jazz argentina. Universidad Nacional de las Artes, Argentina.',
   keywords: [
@@ -47,7 +35,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#1A1612',
+  themeColor: '#070504',
   colorScheme: 'dark',
 };
 
@@ -70,11 +58,11 @@ export default async function RootLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${cormorant.variable} ${karla.variable} ${spaceMono.variable}`}>
+    <html lang={locale} className={`${archivo.variable} ${manuale.variable}`}>
       <body>
         <a href="#contenido" className="skip-link">{SKIP[locale]}</a>
         <NextIntlClientProvider messages={messages}>
-          <div id="contenido" tabIndex={-1} style={{ outline: 'none' }}>{children}</div>
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>

@@ -504,7 +504,7 @@ export default function DashboardPage() {
   const onlineCourses = COURSES.filter(c => c.type === 'online');
 
   return (
-    <main className="min-h-screen bg-[#1A1612]">
+    <main id="contenido" tabIndex={-1} className="min-h-screen bg-[#1A1612]">
 
       {/* Top bar */}
       <div className="sticky top-0 z-50 bg-[#1A1612]/[0.96] backdrop-blur-md border-b border-[#F5F0E8]/5">

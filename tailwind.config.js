@@ -8,9 +8,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        display: ['var(--font-cormorant)', 'serif'],
-        body: ['var(--font-karla)', 'sans-serif'],
-        mono: ['var(--font-space-mono)', 'monospace'],
+        display: ['var(--font-archivo)', 'sans-serif'],
+        body: ['var(--font-manuale)', 'serif'],
+        mono: ['var(--font-archivo)', 'sans-serif'],
       },
       colors: {
         ebony: '#1A1612',

@@ -166,5 +166,301 @@
     "team": "Research Team",
     "rights": "All rights reserved.",
     "patrimony": "Cultural Heritage of Argentine Jazz Dance"
+  },
+  "sitio": {
+    "menu": "Menu",
+    "principal": "Main",
+    "idiomas": "Language",
+    "inicio": "Home",
+    "saltar": "Skip to content",
+    "nav": {
+      "maestro": "The Maestro",
+      "lenguaje": "The Body Language",
+      "archivo": "The Archive",
+      "transmision": "The Transmission",
+      "investigacion": "Research and Publications",
+      "investigacion_corto": "Research",
+      "fondo": "Fund and T-shirts"
+    },
+    "aviso": "Part of this page is only available in Spanish.",
+    "estados": {
+      "doc": "Documented",
+      "tes": "Testimony",
+      "ver": "To be verified",
+      "int": "Team interpretation"
+    },
+    "portada": {
+      "bajada": "The archive of Manuel Vallejos and his style of jazz dance.",
+      "cta": "Meet the Maestro",
+      "alt": "Manuel Vallejos on stage, standing under a beam of light with one arm reaching up and his legs apart.",
+      "credito": "Photograph: author to be confirmed",
+      "workshop": "Workshop in February 2027",
+      "quien_t": "From Chaco to the university",
+      "quien": "Manuel Vallejos was a dancer, teacher and choreographer. He was a member of the Modern Jazz Ballet and, from 2001, chair professor of Jazz Technique at IUNA, now the Universidad Nacional de las Artes.",
+      "quien_f": "Source: Manuel Vallejos’s résumé.",
+      "quien_l": "See his career with its sources",
+      "caminos": "Five ways into the archive",
+      "c": {
+        "maestro": "Who he was and how we know",
+        "lenguaje": "How it is danced",
+        "archivo": "Photos, posters, documents and videos",
+        "transmision": "Who carries it on",
+        "investigacion": "Projects, documents and essay"
+      },
+      "pieza": "Estela Erman, Manuel Vallejos and Adolfo Colque presented this show at the Sala Pablo Picasso in Complejo La Plaza. The poster announces performances on Sundays in October. It does not give the year.",
+      "pieza_l": "See the poster’s record",
+      "voz_n": "Cecilia Guterman remembers her first class with Manuel, in 1996. Interview by the research team, translated from Spanish.",
+      "voz_l": "Read all the testimonies"
+    },
+    "maestro": {
+      "bajada": "The life of Manuel Vallejos, told with its sources in view. Each fact says whether a document supports it, someone remembers it, or it still needs to be verified.",
+      "datos_t": "The facts and their sources",
+      "filtrar": "Show facts by their support",
+      "todos": "All facts",
+      "fuente": "See the source",
+      "cuenta": "{n, plural, one {# fact} other {# facts}}",
+      "bio_n": "Text by the research team. Some facts are still to be verified.",
+      "linaje": "Technical lineage",
+      "linaje_r": [
+        "Forerunner of Modern Jazz",
+        "Disciple of Matt Mattox",
+        "Pioneer of Modern Jazz in Argentina",
+        "Co-pioneer in Argentina",
+        "Teacher, UNA",
+        "Carrying on the legacy, UNA"
+      ],
+      "grupos": [
+        {
+          "titulo": "Early years",
+          "datos": [
+            {
+              "cuando": "1950, Chaco",
+              "texto": "Year and province of birth.",
+              "estado": "ver",
+              "fuente": "It appears in the project’s texts. A document confirming it is still missing."
+            },
+            {
+              "cuando": "",
+              "texto": "He took his first steps in dance under the guidance of Beatriz De Herles.",
+              "estado": "ver",
+              "fuente": "It appears in the project’s texts. A document confirming it is still missing."
+            },
+            {
+              "cuando": "Resistencia",
+              "texto": "He travelled there to further his training. His teacher arranged contacts so he could grow.",
+              "estado": "ver",
+              "fuente": "It appears in the project’s texts. A document confirming it is still missing."
+            },
+            {
+              "cuando": "",
+              "texto": "He danced with the Ballet de la Provincia del Chaco and the Ballet Universitario of the Universidad Nacional del Nordeste.",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team."
+            },
+            {
+              "cuando": "",
+              "texto": "He was a rural schoolteacher in his province before arriving at Noemí Coelho’s academy.",
+              "estado": "tes",
+              "fuente": "Noemí Coelho, interviewed by the research team."
+            }
+          ]
+        },
+        {
+          "titulo": "Buenos Aires",
+          "datos": [
+            {
+              "cuando": "1970s and 1980s",
+              "texto": "He arrived in Buenos Aires and trained with Noemí Coelho.",
+              "estado": "ver",
+              "fuente": "Coelho recounts that he was her student. A document confirming the dates is still missing."
+            },
+            {
+              "cuando": "",
+              "texto": "Noemí Coelho gave him a scholarship at her academy, along with private classes and talks.",
+              "estado": "tes",
+              "fuente": "Noemí Coelho, interviewed by the research team."
+            },
+            {
+              "cuando": "",
+              "texto": "He was a member of the Modern Jazz Ballet.",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team. Noemí Coelho also recounts it."
+            },
+            {
+              "cuando": "1996",
+              "texto": "He taught at Estela Erman’s studio, at Lavalle and Montevideo streets.",
+              "estado": "tes",
+              "fuente": "Cecilia Guterman, interviewed by the research team."
+            }
+          ]
+        },
+        {
+          "titulo": "Studies and travels",
+          "datos": [
+            {
+              "cuando": "",
+              "texto": "He studied in São Paulo, Paris, Saint-Germain-en-Laye, New York, Kentucky and Boulder.",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team."
+            },
+            {
+              "cuando": "",
+              "texto": "He gave workshops in Santa Cruz de la Sierra, Cochabamba, Joinville and Bento Gonçalves.",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team."
+            },
+            {
+              "cuando": "",
+              "texto": "He created, produced and directed the Primer Encuentro Internacional de Coreógrafos de Danza Jazz (First International Meeting of Jazz Dance Choreographers).",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team."
+            }
+          ]
+        },
+        {
+          "titulo": "The university",
+          "datos": [
+            {
+              "cuando": "2001",
+              "texto": "Chair professor of Jazz Technique at IUNA, now the Universidad Nacional de las Artes.",
+              "estado": "doc",
+              "fuente": "Manuel Vallejos’s résumé, held by the team."
+            },
+            {
+              "cuando": "",
+              "texto": "He was the founding teacher of the chair.",
+              "estado": "ver",
+              "fuente": "The project’s texts say so. His résumé says “titular” (chair professor). A university document is still missing."
+            },
+            {
+              "cuando": "2007",
+              "texto": "He taught at the Fundación Julio Bocca and served as a judge at national and international festivals.",
+              "estado": "ver",
+              "fuente": "His teaching at the Fundación is mentioned in the team’s materials. The year still needs support."
+            },
+            {
+              "cuando": "2021",
+              "texto": "Year of his death.",
+              "estado": "ver",
+              "fuente": "It appears in the project’s texts. A document confirming it is still missing."
+            }
+          ]
+        }
+      ]
+    },
+    "lenguaje": {
+      "cuaderno": "From Manuel’s notebooks",
+      "lectura": "The research team’s reading of Manuel’s style and classes.",
+      "c1": [
+        "Warm-up",
+        "Battement tendu, piqué",
+        "Rond de jambe",
+        "Plié",
+        "Grand battement"
+      ],
+      "c2": [
+        "Warm-up",
+        "Battement tendu, piqué (both with port de bras)",
+        "Rond de jambe",
+        "Plié",
+        "Continuous sequence",
+        "Grand battement"
+      ],
+      "frase": "The reasons for dancing jazz can be very varied, but they cannot be satisfied without a good command of technique, which is nothing more than a good command of the body.",
+      "frase_n": "Attributed to Manuel Vallejos. Authorship to be verified. Translated from Spanish."
+    },
+    "archivo": {
+      "bajada": "Photos, posters, documents and videos gathered by the team. If a fact is missing, the record says so.",
+      "filtrar": "Filter by type",
+      "f": {
+        "todo": "All",
+        "foto": "Photographs",
+        "documento": "Posters and documents",
+        "video": "Videos",
+        "ccc": "2026 recordings"
+      },
+      "cuenta": "{n, plural, one {# item} other {# items}}",
+      "reserva": "Most images and videos will be shown once permissions are in place.",
+      "tipo": {
+        "foto": "Photograph",
+        "afiche": "Poster",
+        "documento": "Document",
+        "video": "Video",
+        "ccc": "2026 recording"
+      },
+      "sincat": "Photographs to be catalogued",
+      "sincat_n": "We do not yet know who appears in them, when, or who took them.",
+      "sincat_i": "Untitled photograph {n}",
+      "ccc_n": "Meetings at the Centro Cultural de la Cooperación. They took place after Manuel’s time and record how his style is passed on.",
+      "volver": "Back to The Archive",
+      "campo": {
+        "tipo": "Type",
+        "tema": "Subject",
+        "personas": "People",
+        "fecha": "Date",
+        "lugar": "Place",
+        "autoria": "Author",
+        "procedencia": "Provenance",
+        "derechos": "Rights",
+        "estado": "Status"
+      },
+      "sin": "No data",
+      "pista": "A clue to its date",
+      "aportar": "Contribute a fact",
+      "drive": "Request access on Drive",
+      "imagen": "Image withheld until permission is granted",
+      "escena": "Manuel Vallejos on stage",
+      "provisorio": "Provisional title."
+    },
+    "transmision": {
+      "bajada": "The style lives on in those who learned it from Manuel and teach it today.",
+      "catedras": "The chairs at UNA",
+      "completas": "Full interviews",
+      "completas_n": "The documents are on Drive, in Spanish, and require access permission.",
+      "mas": "And 37+ more interviews in the archive.",
+      "ccc_t": "2026 recordings",
+      "ccc_l": "See the recordings"
+    },
+    "investigacion": {
+      "contexto": "Institutional context",
+      "ctx": [
+        [
+          "Framework",
+          "Residency Research, Centro Cultural de la Cooperación"
+        ],
+        [
+          "Duration",
+          "6 months (2025–2026)"
+        ],
+        [
+          "Field",
+          "Dance / Movement Arts"
+        ],
+        [
+          "Team",
+          "Prof. Cecilia Guterman, Fabián Mareco and Malena Palet"
+        ],
+        [
+          "Institution",
+          "Universidad Nacional de las Artes (UNA)"
+        ]
+      ],
+      "docs_n": "The documents are on Drive, in Spanish, and require access permission.",
+      "ensayo": "Read the essay (in Spanish)"
+    },
+    "pie": {
+      "equipo": "Research team",
+      "roles": [
+        "Direction, UNA Jazz I and II",
+        "Research and teaching",
+        "Research and teaching",
+        "Research 2025"
+      ],
+      "mas": "Also on this site",
+      "ensayo": "Philosophical essay",
+      "seminarios": "Seminars",
+      "drive": "Archive on Drive",
+      "contacto": "Write to the team"
+    }
   }
 }

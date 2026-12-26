@@ -19,6 +19,13 @@ Registro de los datos sobre Manuel Vallejos usados en el sitio. Las reglas está
 | --- | --- | --- |
 | Nació en 1950 en el Chaco | Por verificar | EQUIPO |
 | Falleció en 2021 | Por verificar | EQUIPO |
+| Primeros pasos en la danza con Beatriz De Herles | Por verificar | EQUIPO |
+| Viajó a Resistencia para perfeccionarse | Por verificar | EQUIPO |
+| Llegó a Buenos Aires en las décadas de 1970 y 1980 | Por verificar | EQUIPO |
+| Estudió en San Pablo, París, Saint-Germain-en-Laye, Nueva York, Kentucky y Boulder | Documentado | CV |
+| Dio workshops en Santa Cruz de la Sierra, Cochabamba, Joinville y Bento Gonçalves | Documentado | CV |
+| Creó, produjo y dirigió el Primer Encuentro Internacional de Coreógrafos de Danza Jazz | Documentado | CV |
+| Dictó clases en la Fundación Julio Bocca en 2007 | Por verificar | EQUIPO |
 | Fue maestro rural antes de llegar a la academia de Coelho | Testimonio | COELHO |
 | Recibió una beca y clases particulares de Coelho | Testimonio | COELHO |
 | Bailó en el Ballet de la Provincia del Chaco y en el Ballet Universitario de la UNNE | Documentado | CV |
@@ -34,5 +41,7 @@ Registro de los datos sobre Manuel Vallejos usados en el sitio. Las reglas está
 - **Año del IV Congreso Internacional de Danza.** El aviso visible dice solo 11 al 14 de octubre.
 - **Foto de Manuel en escena** (`public/manuel-iconic.png`). Faltan autoría, fecha, lugar, permiso y una copia de mejor calidad.
 - **"Docente fundacional"** de la cátedra, en la biografía del sitio: falta el documento.
-- **"47+ generaciones"** en la portada y **"más de 47 entrevistas"** en Testimonios: el mismo número aparece para dos cosas. Falta confirmar ambas.
+- **"47+ generaciones"** en la portada anterior y **"más de 47 entrevistas"** en Testimonios: el mismo número aparece para dos cosas. Falta confirmar ambas.
+- **"Más de 40 años de trayectoria"**, en la portada anterior: falta respaldo. No se muestra en el diseño nuevo.
+- **"Las razones para bailar jazz…"**: las notas de origen no muestran autor. El sitio la presenta como atribuida.
 - **Formación inicial.** La biografía dice que se inició con Noemí Coelho; el currículum menciona ballets del Chaco. Falta ordenar la cronología.
