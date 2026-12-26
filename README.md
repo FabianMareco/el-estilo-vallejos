@@ -63,7 +63,7 @@ app/
     archivo/          — Catálogo y ficha de cada pieza
     transmision/      — Testimonios, cátedras, workshop y seminarios
     investigacion/    — Pregunta, objetivos y documentos
-    ensayo/           — Ensayo filosófico
+    ensayo/           — Ensayo filosófico (oculto; se activa en lib/ensayo.ts)
     fondo/            — Remeras y contacto del Fondo
     dashboard/        — Panel anterior, sin enlaces desde el sitio
     layout.tsx        — Fuentes, idiomas y títulos

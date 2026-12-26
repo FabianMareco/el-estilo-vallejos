@@ -1,10 +1,17 @@
+import type { Metadata } from 'next';
+import { connection } from 'next/server';
+import { notFound } from 'next/navigation';
 import Pagina from '@/components/sitio/Pagina';
+import { ensayoAccesible } from '@/lib/ensayo';
 import { Link } from '@/navegacion';
 
-export const metadata = {
-  title: 'Después de la orgía y el Estilo Vallejos',
-  description: 'Análisis filosófico comparado: Jean Baudrillard y el legado de Manuel Vallejos en la danza jazz.',
-};
+export function generateMetadata(): Metadata {
+  if (!ensayoAccesible()) return {};
+  return {
+    title: 'Después de la orgía y el Estilo Vallejos',
+    description: 'Análisis filosófico comparado: Jean Baudrillard y el legado de Manuel Vallejos en la danza jazz.',
+  };
+}
 
 const FUENTES = [
   'Jean Baudrillard, La transparencia del mal (1990)',
@@ -14,7 +21,10 @@ const FUENTES = [
   'Matt Mattox, entrevista en Dance Magazine (1999)',
 ];
 
-export default function EnsayoPage() {
+export default async function EnsayoPage() {
+  await connection();
+  if (!ensayoAccesible()) notFound();
+
   return (
     <Pagina parcial>
       <article className="ensayo" lang="es">

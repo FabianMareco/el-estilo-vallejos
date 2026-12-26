@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { DRIVE_FOLDER_ROOT } from '@/lib/drive';
+import { ENSAYO_PUBLICO } from '@/lib/ensayo';
 import { Link } from '@/navegacion';
 
 const EQUIPO = ['Prof. Cecilia Guterman', 'Fabián Mareco', 'Malena Palet', 'Lic. Mariana Zourarakis'];
@@ -33,7 +34,7 @@ export default function Pie() {
         <ul className="pie-enlaces">
           <li><Link href="/fondo">{t('nav.fondo')}</Link></li>
           <li><Link href="/transmision#seminarios">{t('pie.seminarios')}</Link></li>
-          <li><Link href="/ensayo">{t('pie.ensayo')}</Link></li>
+          {ENSAYO_PUBLICO && <li><Link href="/ensayo">{t('pie.ensayo')}</Link></li>}
           <li>
             <a href={`https://drive.google.com/drive/folders/${DRIVE_FOLDER_ROOT}`} target="_blank" rel="noopener noreferrer">
               {t('pie.drive')}

@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl';
 import Pagina, { Apertura } from '@/components/sitio/Pagina';
 import { DRIVE_DOCUMENTS, getDocsViewUrl } from '@/lib/drive';
+import { ENSAYO_PUBLICO } from '@/lib/ensayo';
 import { metadatos } from '@/lib/metadatos';
 import { Link } from '@/navegacion';
 
@@ -61,16 +62,18 @@ export default function Investigacion() {
         </div>
       </section>
 
-      <section className="banda telon dos">
-        <h2 lang="es">Después de la orgía y antes del cuerpo</h2>
-        <div>
-          <p className="grande" lang="es">
-            Baudrillard, el simulacro y la resistencia de la técnica Vallejos. Un ensayo que debate por qué el Estilo
-            Vallejos es la respuesta filosófica más contundente al diagnóstico posmoderno.
-          </p>
-          <Link href="/ensayo" className="btn">{t('investigacion.ensayo')}</Link>
-        </div>
-      </section>
+      {ENSAYO_PUBLICO && (
+        <section className="banda telon dos">
+          <h2 lang="es">Después de la orgía y antes del cuerpo</h2>
+          <div>
+            <p className="grande" lang="es">
+              Baudrillard, el simulacro y la resistencia de la técnica Vallejos. Un ensayo que debate por qué el Estilo
+              Vallejos es la respuesta filosófica más contundente al diagnóstico posmoderno.
+            </p>
+            <Link href="/ensayo" className="btn">{t('investigacion.ensayo')}</Link>
+          </div>
+        </section>
+      )}
     </Pagina>
   );
 }
