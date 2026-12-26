@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { Cormorant_Garamond, Karla, Space_Mono } from 'next/font/google';
-import { NextIntlClientProvider } from 'next-intl';
+import { notFound } from 'next/navigation';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
+import { routing } from '@/i18n';
 import './globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -45,11 +47,14 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({
   children,
-  params: { locale },
+  params,
 }: {
   children: React.ReactNode;
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+
   const messages = await getMessages();
 
   return (

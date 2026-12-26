@@ -16,7 +16,7 @@ Google Drive: https://drive.google.com/drive/folders/1REOWH0cnxm5KeHLqJTQDDuaGar
 ## Instalación
 
 ### Requisitos
-- Node.js 18+
+- Node.js 20.9+
 - npm o yarn
 
 ### Pasos
@@ -107,7 +107,7 @@ El sitio es multilingüe con soporte para:
 
 ## Tecnologías
 
-- **Next.js 14** — App Router
+- **Next.js 16** — App Router
 - **next-intl** — Internacionalización (ES/EN/PT)
 - **Tailwind CSS** — Estilos
 - **Google Fonts** — Cormorant Garamond + Karla + Space Mono
